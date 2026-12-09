@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Tvoje Instagram objave bez pokazivanja lica | MojBiznis.online</title>
 <meta content="Osam kratkih sustava za mali Instagram profil. Bez kamere, bez lica. Svaki ispravlja jednu stvar i završava kontrolnom listom. 8 €." name="description"/>
-<meta content="#141414" name="theme-color"/>
+<meta content="#F6EFE2" name="theme-color"/>
 <meta content="website" property="og:type"/>
 <meta content="https://mojbiznis.online/f/content" property="og:url"/>
 <meta content="Tvoje Instagram objave bez pokazivanja lica | MojBiznis.online" property="og:title"/>
@@ -306,6 +306,26 @@
   .sticky-buy span { font-size: 0.9rem; line-height: 1.35; color: var(--cream); }
   .sticky-buy .btn { white-space: nowrap; flex-shrink: 0; }
   @media (min-width: 900px) { .sticky-buy { display: none; } }
+
+  /* KREM TEMA (Željko 9. 12.: publika gen X, bez tamne i smeđe pozadine). Ovaj blok mora ostati zadnji. */
+  :root {
+    --espresso: #F6EFE2; --espresso-2: #FFFBF5; --ink: #EFE3CF;
+    --cream: #141414; --cream-2: #581923; --muted: #5E5E5E;
+    --line: rgba(0, 0, 0, 0.12); --rose: #A3304A; --wine-card: #F7E4E1; --on-wine: #F6EFE2;
+    --latte-2: #FFFBF5;
+  }
+  .skip { background: var(--on-wine); }
+  .btn-primary { color: var(--on-wine); }
+  .btn-outline { border-color: rgba(0, 0, 0, 0.35); }
+  .btn-outline:hover { border-color: var(--wine); color: var(--wine); }
+  .btn-cream { background: var(--on-wine); border-color: var(--on-wine); color: var(--wine); }
+  .text-link { border-bottom-color: rgba(0, 0, 0, 0.35); }
+  .proof h2, .fit h2, .fit-box h3 { color: var(--wine); }
+  .final, .final h2, .final h3, .final p, .final a { color: var(--on-wine); }
+  .final .btn-cream, .final a.btn-cream { color: var(--wine); }
+  .final .consent { color: rgba(246, 239, 226, 0.88); }
+  .final .note { color: rgba(246, 239, 226, 0.8); }
+  .sticky-buy { background: rgba(246, 239, 226, 0.97) !important; }
 </style>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
