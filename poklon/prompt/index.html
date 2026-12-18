@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Besplatni tečaj: neka 5 promptova piše kao ti | mojbiznis.online</title>
-<meta name="description" content="Pet kratkih lekcija, svaka za jednu večer: dva bloka zbog kojih AI piše za tvoju publiku, tvojim glasom, i kako koristiti pet promptova iz reela."/>
+<title>Moj set promptova: tjedan objava za jednu večer | mojbiznis.online</title>
+<meta name="description" content="Osam promptova koje koristim poslije posla: od toga da AI nauči kako pišeš i kome pišeš do plana za idući tjedan. Svaki s gumbom Kopiraj."/>
 <meta name="robots" content="noindex"/>
 <meta name="theme-color" content="#F6EFE2"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E"/>
@@ -26,12 +26,18 @@ p{margin:0 0 12px}.muted{color:var(--muted)}
 .card{border:1px solid var(--line);border-radius:14px;padding:20px 18px 14px;margin:18px 0;background:var(--paper)}
 .num{display:inline-block;min-width:2rem;color:var(--muted);font-family:var(--serif)}
 .k{font-weight:600}
-.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px}
+.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px;border:0;font:inherit;cursor:pointer}
 .btn:hover{background:var(--wine-hover)}
+.btn.small{padding:8px 14px;font-size:.95rem;margin:4px 0 8px}
 .rule{border-left:3px solid var(--wine);padding:6px 0 6px 14px;margin:28px 0}
-.p{background:var(--paper);border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-style:italic;margin:8px 0 14px}
 ol,ul{margin:0 0 12px;padding-left:1.3rem}li{margin:0 0 6px}
-.tease{font-style:italic;color:#3a3a3a;border-left:3px solid var(--wine);padding:4px 0 4px 12px;margin:10px 0 4px}
+.when{color:var(--muted);font-size:.97rem;margin:0 0 8px}
+.prompt{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-size:.98rem;line-height:1.5;margin:0 0 6px}
+.form label{display:block;font-weight:600;margin:12px 0 4px}
+.form .hint{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+.form input,.form textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.form textarea{min-height:84px}
+.ok{color:var(--wine);font-weight:600;margin-left:8px}
 .big{font-size:1.15rem}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
 </style>
@@ -39,91 +45,185 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
 <body>
 <div class="bar"><a href="/f/content">Paket od 8 €: 8 sustava i 2 skrivena bonusa →</a></div>
 <main>
-<h1>Besplatni tečaj: neka 5 promptova piše kao ti</h1>
-<p>Napisao si PROMPT. Dobro. Evo besplatnog tečaja koji sam obećao: kako koristiti pet promptova iz reela da ono što dobiješ prestane zvučati kao svačije. Pet kratkih lekcija, svaka za jednu večer. Prije lekcija trebaš znati jednu stvar.</p>
-<p><strong>AI ti zaista može pomoći.</strong> Završio sam poslijediplomski specijalistički studij Marketing posebnih područja na Ekonomskom fakultetu u Osijeku, s fokusom na digitalni marketing. Programirati nisam znao.</p>
-<p>I pazi sad. Uočio sam da na tržištu nedostaje džepno knjigovodstvo za male obrtnike, paušaliste: nešto što sve potrebno za poreznike drži na jednom mjestu i povezano je s e-Računom od FINA-e. Drznuo sam se i isprogramirao tog pomoćnika, iako nemam pojma o kodiranju. Sve uz pomoć Claudea. I to <strong>u 30 dana</strong>. Zamisli komplet knjigovodstvo i knjigovođu kojeg nosiš u džepu, a plaćaš ga <strong>djelić cijene</strong>, i miran si pred poreznom. To je <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>.</p>
-<p>E, ako sam ja sa 55 godina u guzici mogao nešto isprogramirati, onda ti <strong>svakako</strong> možeš napraviti ovo. Kao stručnjak za digitalni marketing mirne ti duše tvrdim da alat više nije prepreka. Hoće li to biti prvih nekoliko eura ili puno više, ne ovisi ni o AI-ju ni o meni, nego o tvojoj <strong>ustrajnosti</strong>.</p>
-<p><strong>Model iza svega:</strong> zadrži posao, razvij vještine koje vrijede, izgradi nešto svoje. U praksi su to tri koraka: proizvod od onoga što znaš, objave o tome i nekoliko eura oglasa dnevno da te vidi više ljudi. Velik dio pisanja odradi AI. Ovih pet lekcija pobrinut će se da piše kao ti.</p>
-<p>Reći ću ti otvoreno kako je ovo složeno. U svakoj lekciji dobivaš <strong>što</strong> i <strong>prvi korak</strong>. Cijeli postupak, greške koje radi gotovo svatko i kontrolne liste nalaze se u <a href="/f/content">paketu od 8 €</a>. Ako ti ovih pet lekcija pomogne, paket je isti stil, samo do kraja.</p>
+<h1>Moj set promptova: tjedan objava za jednu večer poslije posla</h1>
+
+<p>AI zaista pomaže. Važno je da osvijestiš da živiš u vrijeme nevjerojatnih mogućnosti. Uz malo truda da naučiš i upornosti da ono što si naučio disciplinirano radiš svaki dan, možeš postići puno, za sebe i za svoje najmilije.</p>
+<p>Prevedeno: AI je poluga. I sam dobro znaš da polugom podigneš teret koji inače ne bi mogao podići. Tako je i s AI-em. Ako ga koristiš dobro i s dobrom namjerom, pomoći će ti napraviti poslove za koje inače nemaš vremena ili misliš da ih ne možeš napraviti. Kako sam to napravio ja, piše na kraju stranice, i nije obavezno za čitanje.</p>
+<p><strong>A sada, fokusirajmo se na ono zbog čega si stigao ovdje.</strong></p>
 
 <div class="rule">
-<p class="k">Prepoznaješ li se?</p>
-<ul>
-<li>AI ti napiše opis koji zvuči kao priopćenje za medije.</li>
-<li>Svaki dan isto pitanje: što danas objaviti?</li>
-<li>Objaviš, a vidi te ista šačica ljudi.</li>
-<li>Nakon mjesec dana staneš, jer ne znaš radi li išta.</li>
-</ul>
-<p>Za svaku od tih stvari postoji jedan sustav. Ima ih osam i koštaju 8 €.</p>
+<p>Obećao sam ti set promptova koje koristim. Evo ih osam, redom kojim ih koristim. Prvi pokreneš jednom. Ostale koristiš svaki tjedan, i dobiješ plan, tekstove i odgovore za cijeli tjedan objava.</p>
+<p><span class="k">Kako:</span> otvori Claude ili ChatGPT, kopiraj prompt, zalijepi, zamijeni ono u [uglatim zagradama] svojim podacima.</p>
+</div>
+
+<div class="card form">
+<h2>Prije svega: tvoja publika i tvoj glas, jednom</h2>
+<p>Svaki prompt radi bolje kad AI zna kome pišeš. Ispuni ova polja jednom. Kad ih ispuniš, svaki prompt ispod kopira se već s tvojim podacima na vrhu, pa ih ne moraš lijepiti sam. Ništa se ne šalje nikamo: ostaje samo u tvom pregledniku.</p>
+<label for="f-who">Kome pišeš<span class="hint">Npr. „zaposleni od 40 do 60 godina koji rade od 8 do 16”.</span></label>
+<input id="f-who" type="text"/>
+<label for="f-want">Što ta osoba želi</label>
+<input id="f-want" type="text"/>
+<label for="f-stop">Što je koči</label>
+<input id="f-stop" type="text"/>
+<label for="f-tried">Što je već probala</label>
+<input id="f-tried" type="text"/>
+<label for="f-words">5 izraza kojima opisuje svoj problem, njezinim riječima<span class="hint">Iz komentara, poruka ili razgovora. Ne izmišljaj ih.</span></label>
+<textarea id="f-words"></textarea>
+<label for="f-voice">Tvoja datoteka glasa (kratki opis kako pišeš)<span class="hint">Dobiješ je iz prompta 1. Zalijepi je ovdje kad je imaš.</span></label>
+<textarea id="f-voice"></textarea>
+<button class="btn small" type="button" id="f-clear">Obriši polja</button>
 </div>
 
 <div class="card">
-<h2><span class="num">1</span>Što nedostaje svim petorim promptovima</h2>
-<p>Pogledaj još jednom pet promptova. Svaki AI-ju daje ulogu, cilj i upute. Nijedan mu ne kaže za koga pišeš ni kako zvučiš. Zato AI tu prazninu popuni prosjekom interneta. Zbog toga zvuči kao svačiji.</p>
-<p>Rješenje su dva kratka bloka koja napišeš jednom i lijepiš na vrh svakog prompta: <strong>blok publike</strong> i <strong>datoteka glasa</strong>. Lekcije 2 i 3 ih slažu. Dvadesetak minuta, jednom.</p>
-<p class="tease">Svaki prompt u <a href="/f/content">paketu od 8 €</a> radi na ta dva bloka. Paket te kroz oba vodi korak po korak.</p>
+<h2><span class="num">1</span>Urednik: AI nauči kako pišeš i kome pišeš</h2>
+<p class="when">Kad: jednom, prve večeri. Ponovno samo kad se nešto promijeni. Ovo je prompt iz reela.</p>
+<div class="prompt" id="p1">Budi moj urednik sadržaja. Postavljaj mi jedno po jedno pitanje dok ne dobiješ dvije stvari.
+Prvo: 3 kratka teksta koja sam napisao bez AI-ja (poruka prijatelju, e-mail, komentar).
+Drugo: osobu kojoj pišem: njezin posao, što želi, što je koči, što je već probala i 5 izraza kojima opisuje svoj problem, njezinim riječima.
+Iz mojih tekstova napiši moju DATOTEKU GLASA: duljina rečenica, riječi koje koristim, riječi koje nikad ne koristim, kako počinjem i kako završavam.
+Onda, mojim glasom i samo za tu osobu, daj mi 7 ideja za objave za ovaj tjedan. Za svaku: pitanje koje ta osoba stvarno postavlja, prvu rečenicu do 12 riječi (i verziju za ekran do 7 riječi) i opis od 3 rečenice.
+Pravila: bez brojki osim ako ih ja dam. Bez uskličnika. Nikad ne koristi „otključaj”, „sljedeća razina”, „podigni na višu razinu” ni „prestani skrolati”.
+Na kraju me pitaj koju ću ideju snimiti večeras poslije posla.</div>
+<button class="btn small copy" type="button" data-p="p1">Kopiraj</button>
+<p class="muted">Što dobiješ spremi: datoteku glasa i opis publike. Datoteku glasa zalijepi u polje iznad.</p>
 </div>
 
 <div class="card">
-<h2><span class="num">2</span>Prvo pokreni prompt 5: tvoj blok publike</h2>
-<p>Većina krene od prompta 1. Ti kreni od prompta 5, onoga u kojem AI glumi tvog idealnog kupca. Popuni zagrade što iskrenije možeš. Kad odgovori, pošalji mu još jednu poruku:</p>
-<div class="p">„Sad sve gore sažmi u pet kratkih redaka koje ću lijepiti na vrh svakog prompta: tko je ta osoba, što želi, što je koči, kojim riječima govori i čega joj je dosta.”</div>
-<p>Tih pet redaka spremi u bilješke. To je tvoj blok publike.</p>
-<p class="tease">To je skraćena verzija. U paketu uz blok publike dolaze i dva izvora ideja: jedan za reelove, drugi za karusele na kojima se ljudi zaustave. Sustav 03 u <a href="/f/content">paketu od 8 €</a>.</p>
+<h2><span class="num">2</span>Scenarij za reel od 8 sekundi</h2>
+<p class="when">Kad: kad izabereš ideju iz prompta 1. Radi s licem i bez lica.</p>
+<div class="prompt" id="p2">Izabrao sam ovu ideju: [IDEJA].
+Napiši mi reel od 8 sekundi u kojem ne govorim. Daj mi:
+1) jednu rečenicu za ekran, do 7 riječi;
+2) što da snimim mobitelom: jedan kadar, gdje i kako. Daj dvije verzije: sa mnom u kadru i bez lica (ruke, stol, ulica, šalica);
+3) opis ispod reela, mojim glasom, do 150 riječi. Sav koristan sadržaj ide u opis, ne na ekran.
+Bez brojki osim ako ih ja dam. Bez uskličnika.</div>
+<button class="btn small copy" type="button" data-p="p2">Kopiraj</button>
 </div>
 
 <div class="card">
-<h2><span class="num">3</span>Neka AI piše kao ti (5 minuta)</h2>
-<p>Kopiraj tri obična teksta koja si ovaj tjedan napisao: poruku, mail, komentar. Ne najbolje, nego obične. Zalijepi ih u Claude ili ChatGPT s ovim:</p>
-<div class="p">„Ovo su tri moja obična teksta. Opiši kako pišem: duljinu rečenica, riječi koje često koristim, ton i što nikad ne radim. Napiši to kao kratke upute koje ću lijepiti na vrh svakog zahtjeva.”</div>
-<p>To je tvoja datoteka glasa. Lijepi je na vrh svakog prompta, odmah ispod bloka publike.</p>
-<p class="tease">Iz „malo bolje” u „zvuči kao ja” pretvaraju je još tri koraka: popis zabranjenih riječi, redak koji AI obvezuje i test od 60 sekundi kojim provjeriš je li uspjelo. To je sustav 02 u <a href="/f/content">paketu</a>.</p>
+<h2><span class="num">3</span>Kraj opisa koji traži jednu stvar</h2>
+<p class="when">Kad: kad imaš opis. Kraj odlučuje hoće li ljudi nešto napraviti.</p>
+<div class="prompt" id="p3">Ovo je opis mog reela: [ZALIJEPI OPIS].
+Napiši mi tri verzije kraja, svaku do 3 retka. Svaka traži samo jednu stvar:
+A) da spreme objavu, i zašto bi im trebala kasnije;
+B) da je pošalju jednoj osobi, i kojoj;
+C) da napišu jednu riječ u komentar da im pošaljem [ŠTO ŠALJEM]. Riječ mora biti kratka, bez č, ć, š, ž i đ, i ne smije se pojavljivati u običnim komentarima. Predloži 3 takve riječi.
+Ne traži dvije stvari odjednom.</div>
+<button class="btn small copy" type="button" data-p="p3">Kopiraj</button>
 </div>
 
 <div class="card">
-<h2><span class="num">4</span>Promptovi 3, 2 i 1, bez pokazivanja lica</h2>
-<p>Sad pokreni prompt 3 s oba bloka na vrhu. Od 30 ideja izaberi sedam za ovaj tjedan. Zatim za svaku pokreni prompt 2 i prompt 1. Ako ne želiš pred kameru, u prompt 2 dodaj jedan redak:</p>
-<div class="p">„Ne pokazujem lice. Predlaži samo kadrove koje mogu snimiti mobitelom: svoje ruke, predmete, stol, ulicu.”</div>
-<p>A u svaki prompt, svih pet, dodaj ovaj redak:</p>
-<div class="p">„Koristi samo činjenice koje ti dam. Nikad ne izmišljaj broj, rezultat ili citat.”</div>
-<p>Izmišljen broj je najbrži način da izgubiš povjerenje čitatelja.</p>
-<p class="tease">Sedam ideja je jedan tjedan. Paket od deset ideja napravi trideset objava, napisanih, složenih i zakazanih jednog nedjeljnog jutra. Sustav 04 u <a href="/f/content">paketu od 8 €</a>.</p>
+<h2><span class="num">4</span>30 ideja iz riječi tvoje publike</h2>
+<p class="when">Kad: jednom mjesečno, ili kad ostaneš bez ideja.</p>
+<div class="prompt" id="p4">Za svaki od 5 izraza moje publike smisli 6 ideja za objave, ukupno 30.
+Svaka ideja je pitanje koje ta osoba stvarno postavlja, napisano njezinim riječima, ne mojim.
+Poredaj ih ovako: prvo one na koje mogu odgovoriti iz vlastitog iskustva, a na kraju one za koje moram nešto provjeriti. Te zadnje označi s „PROVJERI”.</div>
+<button class="btn small copy" type="button" data-p="p4">Kopiraj</button>
 </div>
 
 <div class="card">
-<h2><span class="num">5</span>Prompt 1 završava riječju za komentar. Dobro je izaberi.</h2>
-<p>Prompt 1 traži od čitatelja da u komentar napišu riječ. Upravo si to i ti napravio: napisao si PROMPT ispod mog reela i poruka je stigla sama, bez mene. Tako do tebe dolaze ljudi koje tvoja tema zanima, i to dok si na poslu.</p>
-<p>Izaberi riječ koja se lako napiše i koja se ne pojavljuje u običnim komentarima. Riječ poput „super” ili „da” poslat će tvoj link ljudima koji ga nisu tražili.</p>
-<p class="tease">Ovo isto možeš postaviti za trideset minuta, na besplatnom planu. Sustav 05 u <a href="/f/content">paketu</a>.</p>
+<h2><span class="num">5</span>Jedna ideja, tri objave</h2>
+<p class="when">Kad: kad imaš ideju koja je dobro prošla ili koju voliš.</p>
+<div class="prompt" id="p5">Od ove ideje: [IDEJA] napravi mi tri različite objave:
+1) karusel od 7 slajdova, na svakom do 12 riječi, zadnji slajd traži jednu stvar;
+2) priču (story) od 3 kadra, treći kadar je pitanje za pratitelje;
+3) kratku objavu za Facebook od 5 rečenica.
+Isti sadržaj, drugačiji oblik. Ne ponavljaj iste rečenice u sva tri.</div>
+<button class="btn small copy" type="button" data-p="p5">Kopiraj</button>
 </div>
 
-<a class="btn" href="/f/content">Uzmi svih osam — 8 € →</a>
+<div class="card">
+<h2><span class="num">6</span>Odgovori na komentare tvojim glasom</h2>
+<p class="when">Kad: svaki dan, pet minuta. Svaki odgovor je razgovor s nekim tko te već primijetio.</p>
+<div class="prompt" id="p6">Evo komentara ispod moje objave: [ZALIJEPI KOMENTARE].
+Za svaki napiši odgovor od 1 do 2 rečenice, mojim glasom.
+Ako netko pita nešto konkretno, odgovori konkretno.
+Ako netko samo pohvali, zahvali i postavi mu jedno pitanje o njemu.
+U odgovorima ništa ne prodaj i ne šalji linkove.</div>
+<button class="btn small copy" type="button" data-p="p6">Kopiraj</button>
+</div>
 
-<h2>Što još NIJE u ovom tečaju, a jest u paketu</h2>
-<p>Prompt 4 pretvara pažnju u prodaju. Ali pažnja mora doći prva. Taj dio je u paketu:</p>
-<ul>
-<li>jedan broj koji pokazuje vide li tvoje objave stranci, i četiri stvari koje ga gase;</li>
-<li>trideset objava, napisanih i zakazanih jednog nedjeljnog jutra;</li>
-<li>stupac koji Ads Manager skriva i tvoj stvarni trošak po pratitelju.</li>
-</ul>
+<div class="card">
+<h2><span class="num">7</span>Tjedni pregled: što ponoviti, što izbaciti</h2>
+<p class="when">Kad: nedjeljom navečer, deset minuta. Brojke prepiši iz uvida (Insights) svake objave.</p>
+<div class="prompt" id="p7">Ovo su moje objave ovaj tjedan. Za svaku: tema, prva rečenica, pregledi, spremanja, dijeljenja, posjeti profilu, novi pratitelji.
+[ZALIJEPI]
+Lajkove ne gledaj. Reci mi:
+1) koje dvije objave ponoviti za dva tjedna, s novom prvom rečenicom;
+2) koju temu izbaciti;
+3) jednu stvar koju da promijenim idući tjedan.
+Ako je brojki premalo za zaključak, reci to otvoreno i ne izmišljaj razloge.</div>
+<button class="btn small copy" type="button" data-p="p7">Kopiraj</button>
+</div>
 
-<h2>I dva bonusa kojih nema na prodajnoj stranici</h2>
-<ul>
-<li><span class="k">Dnevna priča:</span> Instagram priče, mjesto gdje ljudi koji te već prate stvarno kupuju. Četiri minute ujutro.</li>
-<li><span class="k">Izađi iz sjene:</span> sve u paketu radi bez lica. Ako jednog dana poželiš pokazati više, vodi te kroz četiri koraka: ruke, glas, prisutnost, lice. Tvojim tempom.</li>
-</ul>
+<div class="card">
+<h2><span class="num">8</span>Najbolja objava, ponovno</h2>
+<p class="when">Kad: dva tjedna nakon objave koja je prošla najbolje. Ono što je jednom upalilo, vrijedi probati opet.</p>
+<div class="prompt" id="p8">Ovo je moja objava koja je najbolje prošla: [PRVA REČENICA, OPIS, BROJKE].
+Želim je objaviti ponovno. Napiši mi 5 novih prvih rečenica za istu poruku, svaku s drugog kuta:
+1) situacija u kojoj je ta osoba upravo sada;
+2) greška koju radi;
+3) pitanje na koje bi odgovorila „da”;
+4) mali istiniti broj (samo ako ti ga dam);
+5) rezultat u 3 riječi.
+Ostatak opisa ostaje isti.</div>
+<button class="btn small copy" type="button" data-p="p8">Kopiraj</button>
+</div>
 
-<p class="big"><strong>Osam sustava i dva bonusa za 8 €.</strong> Euro po sustavu, a bonusi su gratis. Manje od jedne pizze.</p>
+<div class="card">
+<h2>Kako sam to napravio ja <span class="muted" style="font-size:1rem">(nije obavezno)</span></h2>
+<p>Završio sam poslijediplomski specijalistički studij Marketing posebnih područja na Ekonomskom fakultetu u Osijeku, s fokusom na digitalni marketing. Programirati nisam znao. Uočio sam da malim obrtnicima, paušalistima, nedostaje džepno knjigovodstvo povezano s e-Računom od FINA-e, i uz pomoć Claudea sam ga isprogramirao u 30 dana. To je <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>.</p>
+<p>Ako sam ja s 55 godina to mogao, alat više nije tvoja prepreka. Prepreka je samo hoćeš li to raditi svaki dan.</p>
+</div>
+
+<h2>Ako želiš cijeli postupak oko ovih promptova</h2>
+<p>Promptovi su alat. Ono što ih pretvara u rezultat je postupak: kako izabrati jednu temu i jednu osobu, kako napisati prvu rečenicu koja zaustavi palac, kako postaviti poruku koja sama odgovara na riječ iz komentara i kako prvih 30 dana mjeriti prave brojke. To je osam kratkih sustava, s kontrolnim listama, u <a href="/f/content">paketu od 8 €</a>. Ako ti ovi promptovi pomognu, paket je isti stil, do kraja.</p>
 <p><strong>Rizik je na meni.</strong> Primijeni barem tri od osam sustava. Ako ti nijedan ništa ne uštedi, pošalji mi mail s onim što si probao i vraćam svaki cent, bez rasprave.</p>
-<p>PDF stiže odmah nakon plaćanja, na mobitel. Možeš krenuti večeras.</p>
-<a class="btn" href="/f/content">Uzmi svih osam — 8 € →</a>
+<a class="btn" href="/f/content">Paket od 8 € →</a>
 
-<p><strong>P.S.</strong> Ako nemaš vremena za svih pet lekcija, preskoči ih. Uzmi <a href="/f/content">paket</a> i kreni od datoteke glasa: pet minuta, večeras.</p>
+<p class="muted"><em>AI piše nacrt, ti odlučuješ. Rezultati se razlikuju i traže dosljedan rad. Ovo je način rada, a ne obećanje zarade.</em></p>
 
-<p class="muted"><em>Rezultati nisu zajamčeni. Ovo je način rada, a ne obećanje zarade.</em></p>
-
-<footer>Ovo je besplatno. Za sljedeću lekciju zaprati <a href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">@mojbiznisonline</a>.</footer>
+<footer>Ovo je besplatno. Za sljedeći prompt zaprati <a href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">@mojbiznisonline</a>.</footer>
 </main>
+<script>
+(function(){
+  var ids=['f-who','f-want','f-stop','f-tried','f-words','f-voice'];
+  function store(){try{return window.localStorage}catch(e){return null}}
+  var st=store();
+  ids.forEach(function(id){
+    var el=document.getElementById(id);
+    try{var v=st&&st.getItem('mb_'+id); if(v) el.value=v;}catch(e){}
+    el.addEventListener('input',function(){try{st&&st.setItem('mb_'+id,el.value)}catch(e){}});
+  });
+  document.getElementById('f-clear').addEventListener('click',function(){
+    ids.forEach(function(id){document.getElementById(id).value='';try{st&&st.removeItem('mb_'+id)}catch(e){}});
+  });
+  function header(){
+    var v=function(id){return document.getElementById(id).value.trim()};
+    var parts=[];
+    if(v('f-voice')) parts.push('MOJ GLAS (piši ovako):\n'+v('f-voice'));
+    var aud=[];
+    if(v('f-who')) aud.push('Pišem za: '+v('f-who'));
+    if(v('f-want')) aud.push('Što želi: '+v('f-want'));
+    if(v('f-stop')) aud.push('Što je koči: '+v('f-stop'));
+    if(v('f-tried')) aud.push('Što je već probala: '+v('f-tried'));
+    if(v('f-words')) aud.push('Njezini izrazi: '+v('f-words'));
+    if(aud.length) parts.push('MOJA PUBLIKA:\n'+aud.join('\n'));
+    return parts.length? parts.join('\n\n')+'\n\n---\n\n' : '';
+  }
+  function copyText(t,btn){
+    function done(){var s=btn.nextElementSibling; if(!s||!s.classList.contains('ok')){s=document.createElement('span');s.className='ok';btn.after(s);} s.textContent='Kopirano'; setTimeout(function(){s.textContent=''},2000);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback(t);done();});}
+    else{fallback(t);done();}
+  }
+  function fallback(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();}
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.getAttribute('data-p'); var t=document.getElementById(id).innerText;
+      copyText((id==='p1'?'':header())+t,b);
+    });
+  });
+})();
+</script>
 </body>
 </html>
