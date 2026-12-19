@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Besplatni mini tečaj: Instagram uz posao, uz Claude | MojBiznis.online</title>
-<meta name="description" content="Pet kratkih lekcija, svaka za jednu večer: kako graditi Instagram uz posao od 8 do 16, uz Claude."/>
+<title>Besplatni tečaj: tvoja Instagram stranica bez lica u 7 večeri | mojbiznis.online</title>
+<meta name="description" content="7 Claude promptova iz reela, poboljšanih, jedan po večeri, uz to što napraviti sa svakim odgovorom, i kako sadržaj postaje izvor prihoda."/>
 <meta name="robots" content="noindex"/>
 <meta name="theme-color" content="#F6EFE2"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E"/>
@@ -26,94 +26,145 @@ p{margin:0 0 12px}.muted{color:var(--muted)}
 .card{border:1px solid var(--line);border-radius:14px;padding:20px 18px 14px;margin:18px 0;background:var(--paper)}
 .num{display:inline-block;min-width:2rem;color:var(--muted);font-family:var(--serif)}
 .k{font-weight:600}
-.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px}
+.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px;border:0;font:inherit;cursor:pointer}
 .btn:hover{background:var(--wine-hover)}
+.btn.small{padding:8px 14px;font-size:.95rem;margin:4px 0 8px}
 .rule{border-left:3px solid var(--wine);padding:6px 0 6px 14px;margin:28px 0}
-.p{background:var(--paper);border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-style:italic;margin:8px 0 14px}
 ol,ul{margin:0 0 12px;padding-left:1.3rem}li{margin:0 0 6px}
-.tease{font-style:italic;color:#3a3a3a;border-left:3px solid var(--wine);padding:4px 0 4px 12px;margin:10px 0 4px}
+.when{color:var(--muted);font-size:.97rem;margin:0 0 8px}
+.prompt{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-size:.98rem;line-height:1.5;margin:0 0 6px}
+.form label{display:block;font-weight:600;margin:12px 0 4px}
+.form .hint{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+.form input,.form textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.form textarea{min-height:84px}
+.ok{color:var(--wine);font-weight:600;margin-left:8px}
 .big{font-size:1.15rem}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
+
+.then{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px}
+.done{display:flex;align-items:center;gap:10px;margin:8px 0 2px;font-weight:600;color:var(--wine);cursor:pointer}
+.done input{width:22px;height:22px;accent-color:#581923}
+.card.is-done{opacity:.78;border-color:#581923}
+.progress{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);margin:0 0 6px}
+.bar2{height:10px;border-radius:6px;background:rgba(88,25,35,.15);overflow:hidden}
+.bar2 i{display:block;height:100%;width:0;background:#581923;transition:width .3s}
+.progress p{margin:6px 0 0;font-size:.95rem;color:var(--muted)}
+.chain{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0 14px;font-size:1rem;line-height:1.7}
+.chain b{color:var(--wine)}
 </style>
 </head>
 <body>
 <div class="bar"><a href="/f/content">Paket od 8 €: 8 sustava i 2 skrivena bonusa →</a></div>
 <main>
-<h1>Besplatni mini tečaj: Instagram uz posao, uz Claude</h1>
-<p>Napisao si CLAUDE. Dobro. Prije lekcija trebaš znati jednu stvar.</p>
-<p><strong>AI ti zaista može pomoći.</strong> Završio sam poslijediplomski specijalistički studij Marketing posebnih područja na Ekonomskom fakultetu u Osijeku, s fokusom na digitalni marketing. Programirati nisam znao.</p>
-<p>I pazi sad. Uočio sam da na tržištu nedostaje džepno knjigovodstvo za male obrtnike, paušaliste: nešto što sve potrebno za poreznike drži na jednom mjestu i povezano je s e-Računom od FINA-e. Drznuo sam se i isprogramirao tog pomoćnika, iako nemam pojma o kodiranju. Sve uz pomoć Claudea. I to <strong>u 30 dana</strong>. Zamisli komplet knjigovodstvo i knjigovođu kojeg nosiš u džepu, a plaćaš ga <strong>djelić cijene</strong>, i miran si pred poreznom. To je <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>.</p>
-<p>E, ako sam ja sa 55 godina u guzici mogao nešto isprogramirati, onda ti <strong>svakako</strong> možeš napraviti ovo. Kao stručnjak za digitalni marketing mirne ti duše tvrdim da alat više nije prepreka. Hoće li to biti prvih nekoliko eura ili puno više, ne ovisi ni o AI-ju ni o meni, nego o tvojoj <strong>ustrajnosti</strong>.</p>
-<p>Evo pet lekcija, svaka za jednu večer. Reći ću ti otvoreno kako je ovo složeno. U svakoj lekciji dobivaš <strong>što</strong> i <strong>prvi korak</strong>. Cijeli postupak, greške koje radi gotovo svatko i kontrolne liste nalaze se u <a href="/f/content">paketu od 8 €</a>. Ako ti ovih pet lekcija pomogne, paket je isti stil, samo do kraja.</p>
-
+<h1>Tvoja Instagram stranica bez lica u 7 večeri</h1>
+<p>AI zaista pomaže. Važno je da osvijestiš da živiš u vrijeme nevjerojatnih mogućnosti. Uz malo truda da naučiš i upornosti da ono što si naučio disciplinirano radiš svaki dan, možeš postići puno, za sebe i za svoje najmilije.</p>
+<p>Prevedeno: AI je poluga. I sam dobro znaš da polugom podigneš teret koji inače ne bi mogao podići. Tako je i s AI-em. Ako ga koristiš dobro i s dobrom namjerom, pomoći će ti napraviti poslove za koje inače nemaš vremena ili misliš da ih ne možeš napraviti. Kako sam to napravio ja, piše na kraju stranice, i nije obavezno za čitanje.</p>
+<p><strong>A sada, fokusirajmo se na ono zbog čega si stigao ovdje.</strong></p>
 <div class="rule">
-<p class="k">Prepoznaješ li se?</p>
-<ul>
-<li>Objaviš, a vidi te ista šačica ljudi.</li>
-<li>AI ti napiše tekst koji zvuči kao priopćenje za medije.</li>
-<li>Svaki dan isto pitanje: što danas objaviti?</li>
-<li>Nakon mjesec dana staneš, jer ne znaš radi li išta.</li>
-</ul>
-<p>Za svaku od tih stvari postoji jedan sustav. Ima ih osam i koštaju 8 €.</p>
+<p>Napisao si CLAUDE. Evo besplatnog tečaja koji sam obećao. To je sedam promptova iz reela, poboljšanih, jedan po večeri. Uz svaki piše točno što napraviti s odgovorom, pa nakon tjedan dana imaš nišu, popis problema o kojima ćeš objavljivati, prve scenarije i plan za 30 dana.</p>
+<p>Na kraju te čeka dio koji je reel samo spomenuo: kako sadržaj postaje izvor prihoda.</p>
+<p><span class="k">Kako:</span> otvori Claude (ili ChatGPT), pokreni prompt te večeri u istom razgovoru i označi večer kad je gotova. Napredak ostaje spremljen u ovom pregledniku.</p>
 </div>
-
+<div class="progress"><div class="bar2"><i id="pbar"></i></div><p id="ptext">0 / 7 večeri gotovo</p></div>
+<div class="card form">
+<h2>Tvoji podaci, jednom</h2>
+<p>Upiši ih nakon prve večeri. Svaki gumb „Kopiraj” onda ih sam stavi u prompt. Ništa što upišeš ne izlazi iz tvog preglednika.</p>
+<label for="f-niche">Tvoja niša<span class="hint">Dobiješ je prve večeri.</span></label>
+<input id="f-niche" type="text"/>
+<label for="f-person">Jedna osoba za koju objavljuješ<span class="hint">Na primjer, „ljudi stariji od 50 koji rade od 8 do 16 i ne žele se snimati”.</span></label>
+<input id="f-person" type="text"/>
+<label for="f-topic">Tema tvog prvog reela<span class="hint">Izaberi jedan problem s druge večeri.</span></label>
+<input id="f-topic" type="text"/>
+<label for="f-hours">Koliko sati tjedno možeš dati, uz posao<span class="hint">Budi iskren. 5 je dobar početak.</span></label>
+<input id="f-hours" type="text"/>
+<button class="btn small" type="button" id="f-clear">Obriši polja</button>
+</div>
+<div class="card" id="c1">
+<h2><span class="num">1</span>Večer 1: Pronađi nišu koja može zarađivati</h2>
+<div class="prompt" id="p1">Predloži 10 Instagram niša u kojima profil bez lica može privući ljude koji će platiti da riješe svoj problem. Ne zanimaju me prazne brojke. Za svaku nišu napiši: tko je ta jedna osoba, koji bi problem platila da riješi i kako bi početnik bez kamere tamo zaradio prvi novac (vlastiti mali proizvod, usluga ili preporuka proizvoda koje stvarno koristi). Poredaj ih od najlakše za početnika. Zatim mi postavi tri pitanja o mom iskustvu i preporuči jednu nišu koja mi najbolje pristaje.</div>
+<button class="btn small copy" type="button" data-p="p1">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> izaberi jednu nišu i upiši je gore. Ne biraj najveću. Biraj onu o kojoj nešto znaš i kojom bi se rado bavio godinu dana.</p>
+<label class="done"><input type="checkbox" id="d1"/> Gotovo</label>
+</div>
+<div class="card" id="c2">
+<h2><span class="num">2</span>Večer 2: Otkrij što tvojim ljudima treba</h2>
+<div class="prompt" id="p2">Moja niša je [NIŠA], a objavljujem za [OSOBA]. Navedi 20 konkretnih problema, frustracija i izazova koje ta osoba ima upravo sada. Uz svaki napiši rečenicu kojom bi ga ona sama opisala, njezinim riječima. Označi 5 problema za koje bi najvjerojatnije platila rješenje.</div>
+<button class="btn small copy" type="button" data-p="p2">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> spremi popis. To je tvoj plan sadržaja za idući mjesec, a označenih 5 problema kandidati su za tvoj prvi proizvod.</p>
+<label class="done"><input type="checkbox" id="d2"/> Gotovo</label>
+</div>
+<div class="card" id="c3">
+<h2><span class="num">3</span>Večer 3: Pretvori jedan problem u reel</h2>
+<div class="prompt" id="p3">Napiši scenarij za Instagram reel od 20 do 30 sekundi o temi [TEMA] za profil bez lica u niši [NIŠA], za [OSOBA]. Daj mi: prvu rečenicu na ekranu (najviše 10 riječi), kadrove koje mogu snimiti mobitelom bez lica (ruke, stol, šetnja, ekran), tekst na ekranu za svaki kadar i jedan jasan poziv na kraju. Zatim napiši opis do 150 riječi.</div>
+<button class="btn small copy" type="button" data-p="p3">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> snimi ga sutra, za manje od 30 minuta. Kratko i objavljeno bolje je od dugog i isplaniranog.</p>
+<label class="done"><input type="checkbox" id="d3"/> Gotovo</label>
+</div>
+<div class="card" id="c4">
+<h2><span class="num">4</span>Večer 4: Napiši prve rečenice koje zaustave skrolanje</h2>
+<div class="prompt" id="p4">Napiši 10 prvih rečenica za reelove bez lica u niši [NIŠA], za [OSOBA]. Svaka najviše 10 riječi i svaka mora natjerati tu osobu da pomisli „to sam ja”. Uz svaku u jednoj rečenici napiši zašto bi stala. Zatim izaberi 3 najjače i objasni zašto.</div>
+<button class="btn small copy" type="button" data-p="p4">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> prva rečenica ide na ekran u prvoj sekundi, ne na kraj. Ostalih devet čuvaj za sljedeće reelove.</p>
+<label class="done"><input type="checkbox" id="d4"/> Gotovo</label>
+</div>
+<div class="card" id="c5">
+<h2><span class="num">5</span>Večer 5: Pronađi besplatne snimke koje smiješ koristiti</h2>
+<div class="prompt" id="p5">Preporuči 5 besplatnih stranica s b-roll snimkama, stock videima i animacijama koje se legalno smiju koristiti u komercijalne svrhe. Za svaku napiši gdje na stranici piše licenca i što sa snimkama smijem, a što ne. Ako za neku stranicu nisi siguran, reci to.</div>
+<button class="btn small copy" type="button" data-p="p5">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> prije prve objave sam otvori stranicu s licencom. Najsigurnija snimka ipak je tvoja: ruke, stol, šalica, ulica, snimljeni mobitelom.</p>
+<label class="done"><input type="checkbox" id="d5"/> Gotovo</label>
+</div>
+<div class="card" id="c6">
+<h2><span class="num">6</span>Večer 6: Izaberi kako će stranica zarađivati</h2>
+<div class="prompt" id="p6">Daj mi 4 načina na koja profil bez lica u niši [NIŠA] može zarađivati: vlastiti mali digitalni proizvod, usluga u gotovom paketu, preporuka proizvoda koje stvarno koristim (affiliate) i suradnje s brendovima. Za svaki: koliko pratitelja realno treba, koliko vremena do prvog novca i što početnik može napraviti ovaj tjedan. Bez obećanja zarade i bez brojki koje ne možeš potkrijepiti. Preporuči jedan za potpunog početnika.</div>
+<button class="btn small copy" type="button" data-p="p6">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> za većinu početnika najjači prvi korak je mali vlastiti proizvod, napravljen iz jednog od pet problema koje si označio druge večeri.</p>
+<label class="done"><input type="checkbox" id="d6"/> Gotovo</label>
+</div>
+<div class="card" id="c7">
+<h2><span class="num">7</span>Večer 7: Isplaniraj sljedećih 30 dana</h2>
+<div class="prompt" id="p7">Napravi kalendar sadržaja za 30 dana za Instagram profil bez lica u niši [NIŠA], za [OSOBA]. Kombiniraj reelove, karusele i storyje. Dani 1 do 14: rast publike. Dani 15 do 30: jedna ponuda, kroz riječ u komentaru, besplatan poklon pa mali proizvod. Za svaku objavu: prva rečenica, oblik i jedna stvar koju tražim od gledatelja. Imam [X] sati tjedno uz posao, pa neka bude realno.</div>
+<button class="btn small copy" type="button" data-p="p7">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> stavi plan u kalendar na mobitelu i objavi prvu objavu sutra, ne kad bude savršena.</p>
+<label class="done"><input type="checkbox" id="d7"/> Gotovo</label>
+</div>
+<h2>Kako sadržaj postaje izvor prihoda</h2>
+<p>To je dio koji je reel obećao. U jednom retku:</p>
+<p class="chain"><b>Objava</b> zaustavi pravu osobu → <b>ona komentira riječ</b> → <b>automatska poruka</b> joj pošalje besplatan poklon → <b>poklon</b> pokaže da znaš o čemu govoriš → <b>mali proizvod</b> riješi jedan njezin problem → i sve to radi dok si ti na poslu.</p>
+<p>Cijeli taj stroj, postaju po postaju, objasnio sam u besplatnom treningu za početnike: <a href="/poklon/start">kako posao na internetu stvarno radi →</a></p>
 <div class="card">
-<h2><span class="num">1</span>Model u tri koraka</h2>
-<p>Proizvod od onoga što znaš, objave o tome i nekoliko eura oglasa dnevno da te vidi više ljudi. Ne moraš krenuti od proizvoda: možeš krenuti od objava i vidjeti što ljude zanima.</p>
-<p class="tease">Ključ je drugi korak. Bez objava proizvod nitko ne vidi, i zato je <a href="/f/content">paket od 8 €</a> posvećen baš njima.</p>
+<h2>Kako sam to napravio ja <span class="muted" style="font-size:1rem">(nije obavezno)</span></h2>
+<p>Završio sam poslijediplomski specijalistički studij Marketing posebnih područja na Ekonomskom fakultetu u Osijeku, s fokusom na digitalni marketing. Programirati nisam znao. Uočio sam da malim obrtnicima, paušalistima, nedostaje džepno knjigovodstvo povezano s e-Računom od FINA-e, i uz pomoć Claudea sam ga isprogramirao u 30 dana. To je <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>.</p>
+<p>Ako sam ja s 55 godina to mogao, alat više nije tvoja prepreka. Prepreka je samo hoćeš li to raditi svaki dan.</p>
 </div>
-
-<div class="card">
-<h2><span class="num">2</span>Neka Claude piše kao ti (5 minuta)</h2>
-<p>Kopiraj tri obična teksta koja si ovaj tjedan napisao: poruku, mail, komentar. Ne najbolje, nego obične. Zalijepi ih Claudeu s ovim:</p>
-<div class="p">„Ovo su tri moja obična teksta. Opiši kako pišem: duljinu rečenica, riječi koje često koristim, ton i što nikad ne radim. Napiši to kao kratke upute koje ću lijepiti na vrh svakog zahtjeva.”</div>
-<p>Te upute zalijepi na vrh svakog prompta, i onih 7 iz reela.</p>
-<p class="tease">To je skraćena verzija. Iz „malo bolje” u „zvuči kao ja” pretvaraju je još tri koraka: popis zabranjenih riječi, redak koji AI obvezuje i test od 60 sekundi kojim provjeriš je li uspjelo. To je sustav 02 u <a href="/f/content">paketu</a>.</p>
-</div>
-
-<div class="card">
-<h2><span class="num">3</span>Prva rečenica ima samo jedan posao</h2>
-<p>Ne prodaje i ne objašnjava. Zaustavlja palac. Piši o situaciji u kojoj je tvoj čovjek upravo sada. Mali istiniti broj pobjeđuje velik i okrugao.</p>
-<p class="tease">U paketu je prompt koji piše deset prvih rečenica za tvoju publiku, tri testa kojima izabereš jednu za manje od minute i tri oblika prve rečenice koji stvarno prodaju. Sustav 03 u <a href="/f/content">paketu od 8 €</a>.</p>
-</div>
-
-<div class="card">
-<h2><span class="num">4</span>Riječ u komentaru, poruka u inboxu</h2>
-<p>Upravo si to doživio: napisao si riječ ispod reela i poruka je stigla sama, bez mene. Tako do tebe dolaze ljudi koje tvoja tema zanima, i to dok si na poslu.</p>
-<p class="tease">Ovo isto možeš postaviti za trideset minuta. Sustav 05 u <a href="/f/content">paketu</a>.</p>
-</div>
-
-<div class="card">
-<h2><span class="num">5</span>Prvih 30 dana</h2>
-<p>Objavljuj svaki dan i gledaj spremanja, a ne lajkove. Većina odustane nakon prvog mjeseca jer odlučuje po raspoloženju.</p>
-<p class="tease">Datumi provjere, tri broja i jedno pravilo kad nastaviti, a kad promijeniti smjer: sustav 08 u <a href="/f/content">paketu od 8 €</a>.</p>
-</div>
-
-<a class="btn" href="/f/content">Uzmi svih osam — 8 € →</a>
-
-<h2>Što još NIJE u ovom tečaju, a jest u paketu</h2>
-<ul>
-<li>jedan broj koji pokazuje vide li tvoje objave stranci, i četiri stvari koje ga gase;</li>
-<li>trideset objava, napisanih i zakazanih jednog nedjeljnog jutra;</li>
-<li>stupac koji Ads Manager skriva i tvoj stvarni trošak po pratitelju.</li>
-</ul>
-
-<h2>I dva bonusa kojih nema na prodajnoj stranici</h2>
-<ul>
-<li><span class="k">Dnevna priča:</span> Instagram priče, mjesto gdje ljudi koji te već prate stvarno kupuju. Četiri minute ujutro.</li>
-<li><span class="k">Izađi iz sjene:</span> sve u paketu radi bez lica. Ako jednog dana poželiš pokazati više, vodi te kroz četiri koraka: ruke, glas, prisutnost, lice. Tvojim tempom.</li>
-</ul>
-
-<p class="big"><strong>Osam sustava i dva bonusa za 8 €.</strong> Euro po sustavu, a bonusi su gratis. Manje od jedne pizze.</p>
+<h2>Ako želiš cijeli postupak za stranicu bez lica</h2>
+<p>Promptovi ti daju materijal. Postupak oko njih je ono zbog čega te vide: jedan broj koji pokazuje vide li tvoje objave stranci, datoteka glasa zbog koje AI piše kao ti, rutina za prvu rečenicu, mjesec objava u jednom sjedenju i automatska poruka koja odgovara na riječ iz komentara. To je osam kratkih sustava, s kontrolnim listama, u <a href="/f/content">paketu od 8 €</a>. Bez lica, bez kamere.</p>
 <p><strong>Rizik je na meni.</strong> Primijeni barem tri od osam sustava. Ako ti nijedan ništa ne uštedi, pošalji mi mail s onim što si probao i vraćam svaki cent, bez rasprave.</p>
-<p>PDF stiže odmah nakon plaćanja, na mobitel. Možeš krenuti večeras.</p>
-<a class="btn" href="/f/content">Uzmi svih osam — 8 € →</a>
-
-<p><strong>P.S.</strong> Ako nemaš vremena za svih pet lekcija, preskoči ih. Uzmi <a href="/f/content">paket</a> i kreni od datoteke glasa: pet minuta, večeras.</p>
-
-<p class="muted"><em>Rezultati nisu zajamčeni. Ovo je način rada, a ne obećanje zarade.</em></p>
-
+<a class="btn" href="/f/content">Paket od 8 € →</a>
+<p class="muted"><em>Rezultati nisu zajamčeni i razlikuju se od osobe do osobe. Izgradnja online posla traži vrijeme, dosljedan trud i spremnost na učenje. Ovaj sadržaj je samo edukativan i ne obećava određene financijske rezultate.</em></p>
 <footer>Ovo je besplatno. Za sljedeću lekciju zaprati <a href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">@mojbiznisonline</a>.</footer>
 </main>
+<script>
+var CFG={"prefix": "mb_cl_", "tokens": {"[NIŠA]": "f-niche", "[OSOBA]": "f-person", "[TEMA]": "f-topic", "[X]": "f-hours"}, "copied": "Kopirano", "prog": "večeri gotovo", "all": "Svih sedam je gotovo. Sad objavi prvu objavu sutra, ne kad bude savršena."};
+(function(){
+  var st=null; try{st=window.localStorage}catch(e){}
+  function g(id){return document.getElementById(id)}
+  var fids=['f-niche','f-person','f-topic','f-hours'];
+  function get(k){try{return st?st.getItem(CFG.prefix+k):null}catch(e){return null}}
+  function put(k,v){try{st&&st.setItem(CFG.prefix+k,v)}catch(e){}}
+  for(var i=0;i<fids.length;i++){(function(id){var el=g(id);var v=get(id);if(v)el.value=v;el.addEventListener('input',function(){put(id,el.value)});})(fids[i]);}
+  g('f-clear').addEventListener('click',function(){for(var i=0;i<fids.length;i++){g(fids[i]).value='';put(fids[i],'');}});
+  function prog(){var n=0;for(var i=1;i<=7;i++){var c=g('d'+i).checked;if(c)n++;g('c'+i).className=c?'card is-done':'card';}
+    g('pbar').style.width=(n/7*100)+'%';g('ptext').textContent=n===7?CFG.all:(n+' / 7 '+CFG.prog);}
+  for(var j=1;j<=7;j++){(function(k){var d=g('d'+k);d.checked=get('d'+k)==='1';d.addEventListener('change',function(){put('d'+k,d.checked?'1':'0');prog();});})(j);}
+  prog();
+  function fill(t){for(var tok in CFG.tokens){var v=g(CFG.tokens[tok]).value.trim();if(v){t=t.split(tok).join(v);}}return t;}
+  function fallback(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);}
+  function done(btn){var s=btn.nextElementSibling;if(!s||s.className!=='ok'){s=document.createElement('span');s.className='ok';btn.parentNode.insertBefore(s,btn.nextSibling);}s.textContent=CFG.copied;setTimeout(function(){s.textContent=''},2000);}
+  var bs=document.querySelectorAll('.copy');
+  for(var k=0;k<bs.length;k++){(function(b){b.addEventListener('click',function(){var t=fill(g(b.getAttribute('data-p')).textContent);
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done(b)},function(){fallback(t);done(b);});}else{fallback(t);done(b);}});})(bs[k]);}
+})();
+</script>
 </body>
 </html>
