@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Besplatni trening: online posao koji gradim nakon posla | MojBiznis.online</title>
-<meta name="description" content="Pet kratkih lekcija, svaka za jednu večer: plan za 100 dana, datoteka glasa, prve rečenice i model koji gradim uz posao od 8 do 16."/>
+<title>Besplatni trening: tvoj plan za 100 dana uz posao od 8 do 16 | mojbiznis.online</title>
+<meta name="description" content="Prompt za plan od 100 dana iz reela, pretvoren u deset dijelova po deset dana za 5 do 10 sati tjedno, s provjerama, planom za ispis i poslovnim modelom iza njega."/>
 <meta name="robots" content="noindex"/>
 <meta name="theme-color" content="#F6EFE2"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E"/>
@@ -26,97 +26,246 @@ p{margin:0 0 12px}.muted{color:var(--muted)}
 .card{border:1px solid var(--line);border-radius:14px;padding:20px 18px 14px;margin:18px 0;background:var(--paper)}
 .num{display:inline-block;min-width:2rem;color:var(--muted);font-family:var(--serif)}
 .k{font-weight:600}
-.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px}
+.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px;border:0;font:inherit;cursor:pointer}
 .btn:hover{background:var(--wine-hover)}
+.btn.small{padding:8px 14px;font-size:.95rem;margin:4px 0 8px}
 .rule{border-left:3px solid var(--wine);padding:6px 0 6px 14px;margin:28px 0}
-.p{background:var(--paper);border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-style:italic;margin:8px 0 14px}
 ol,ul{margin:0 0 12px;padding-left:1.3rem}li{margin:0 0 6px}
-.tease{font-style:italic;color:#3a3a3a;border-left:3px solid var(--wine);padding:4px 0 4px 12px;margin:10px 0 4px}
+.when{color:var(--muted);font-size:.97rem;margin:0 0 8px}
+.prompt{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-size:.98rem;line-height:1.5;margin:0 0 6px}
+.form label{display:block;font-weight:600;margin:12px 0 4px}
+.form .hint{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+.form input,.form textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.form textarea{min-height:84px}
+.ok{color:var(--wine);font-weight:600;margin-left:8px}
 .big{font-size:1.15rem}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
+
+.how{border:2px solid var(--wine);border-radius:14px;padding:16px 18px 10px;margin:18px 0 8px;background:var(--paper)}
+.how .tag,.rung .tag{display:block;color:var(--wine);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 4px}
+.how h3,.rung h3{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--wine);margin:0 0 8px}
+.how .go{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:10px;margin:4px 0 8px}
+.how .go:hover{background:var(--wine-hover)}
+.tools{margin:40px 0 8px}
+.rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px 10px;margin:12px 0;background:#fff}
+.rung .price{font-family:var(--serif);font-size:1.45rem;color:var(--wine);margin:0 0 2px}
+
+.then{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px}
+.done{display:flex;align-items:center;gap:10px;margin:8px 0 2px;font-weight:600;color:var(--wine);cursor:pointer}
+.done input{width:22px;height:22px;accent-color:#581923}
+.card.is-done{opacity:.78;border-color:#581923}
+.progress{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);margin:0 0 6px}
+.bar2{height:10px;border-radius:6px;background:rgba(88,25,35,.15);overflow:hidden}
+.bar2 i{display:block;height:100%;width:0;background:#581923;transition:width .3s}
+.progress p{margin:6px 0 0;font-size:.95rem;color:var(--muted)}
+.goal{font-weight:600;margin:0 0 6px}
+.days{color:var(--muted);font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.chain{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0 14px;line-height:1.7}
+.chain b{color:var(--wine)}
+#onepage{display:none}
+@media print{body{background:#fff}.bar,main>*:not(#onepage){display:none!important}#onepage{display:block!important}
+#onepage table{width:100%;border-collapse:collapse;font-size:11pt}#onepage td,#onepage th{border:1px solid #999;padding:6px;vertical-align:top;text-align:left}}
 </style>
 </head>
 <body>
-<div class="bar"><a href="/f/content">Paket od 8 €: 8 sustava i 2 skrivena bonusa →</a></div>
+<div class="bar"><a href="#alati">Tri alata za sljedeći korak: paket, Engine i The Small Exit →</a></div>
 <main>
-<h1>Besplatni trening: online posao koji gradim nakon posla</h1>
-<p>Napisao si TRENING. Dobro. Evo besplatnog treninga koji sam obećao: model koji gradim nakon posla, u pet kratkih lekcija, svaka za jednu večer. Prije lekcija trebaš znati jednu stvar.</p>
-<p><strong>AI ti zaista može pomoći.</strong> Završio sam poslijediplomski specijalistički studij Marketing posebnih područja na Ekonomskom fakultetu u Osijeku, s fokusom na digitalni marketing. Programirati nisam znao.</p>
-<p>I pazi sad. Uočio sam da na tržištu nedostaje džepno knjigovodstvo za male obrtnike, paušaliste: nešto što sve potrebno za poreznike drži na jednom mjestu i povezano je s e-Računom od FINA-e. Drznuo sam se i isprogramirao tog pomoćnika, iako nemam pojma o kodiranju. Sve uz pomoć Claudea. I to <strong>u 30 dana</strong>. Zamisli komplet knjigovodstvo i knjigovođu kojeg nosiš u džepu, a plaćaš ga <strong>djelić cijene</strong>, i miran si pred poreznom. To je <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>.</p>
-<p>E, ako sam ja sa 55 godina u guzici mogao nešto isprogramirati, onda ti <strong>svakako</strong> možeš napraviti ovo. Kao stručnjak za digitalni marketing mirne ti duše tvrdim da alat više nije prepreka. Hoće li to biti prvih nekoliko eura ili puno više, ne ovisi ni o AI-ju ni o meni, nego o tvojoj <strong>ustrajnosti</strong>.</p>
-<p><strong>Model iza svega:</strong> zadrži posao, razvij vještine koje vrijede, izgradi nešto svoje. U praksi su to tri koraka: proizvod od onoga što znaš, objave o tome i nekoliko eura oglasa dnevno da te vidi više ljudi.</p>
-<p>Reći ću ti otvoreno kako je ovo složeno. U svakoj lekciji dobivaš <strong>što</strong> i <strong>prvi korak</strong>. Cijeli postupak, greške koje radi gotovo svatko i kontrolne liste nalaze se u <a href="/f/content">paketu od 8 €</a>. Ako ti ovih pet lekcija pomogne, paket je isti stil, samo do kraja.</p>
-
+<h1>Tvoj plan za 100 dana, uz posao od 8 do 16</h1>
+<p>AI zaista pomaže. Važno je da osvijestiš da živiš u vrijeme nevjerojatnih mogućnosti. Uz malo truda da naučiš i upornosti da ono što si naučio disciplinirano radiš svaki dan, možeš postići puno, za sebe i za svoje najmilije.</p>
+<p>Prevedeno: AI je poluga. I sam dobro znaš da polugom podigneš teret koji inače ne bi mogao podići. Tako je i s AI-em. Ako ga koristiš dobro i s dobrom namjerom, pomoći će ti napraviti poslove za koje inače nemaš vremena ili misliš da ih ne možeš napraviti. Kako sam to napravio ja, piše na kraju stranice, i nije obavezno za čitanje.</p>
+<p><strong>A sada, fokusirajmo se na ono zbog čega si stigao ovdje.</strong></p>
 <div class="rule">
-<p class="k">Prepoznaješ li se?</p>
-<ul>
-<li>Objaviš, a vidi te ista šačica ljudi.</li>
-<li>AI ti napiše tekst koji zvuči kao priopćenje za medije.</li>
-<li>Svaki dan isto pitanje: što danas objaviti?</li>
-<li>Nakon mjesec dana staneš, jer ne znaš radi li išta.</li>
-</ul>
-<p>Za svaku od tih stvari postoji jedan sustav. Ima ih osam i koštaju 8 €.</p>
+<p>Napisao si TRENING. Evo besplatnog treninga koji sam obećao.</p>
+<p>Reel ti je dao jedan prompt koji te ispita i napiše plan za 100 dana. Ova stranica taj plan pretvara u nešto što stvarno možeš pratiti poslije posla: deset dijelova po deset dana, svaki s jednim ciljem i jednim zadatkom, za 5 do 10 sati tjedno. A na kraju ono što je reel obećao: online poslovni model na kojem radim.</p>
+<p><span class="k">Kako:</span> upiši svoje podatke jednom, pokreni prompt savjetnika u Claudeu ili ChatGPT-ju, zatim prolazi dijelove i označi svaki kad je gotov. Napredak ostaje spremljen u ovom pregledniku. Ispiši plan na jednoj stranici i stavi ga gdje ćeš ga vidjeti svaki dan.</p>
 </div>
-
+<div class="progress"><div class="bar2"><i id="pbar"></i></div><p id="ptext">0 / 10 dijelova gotovo</p></div>
+<div class="card form">
+<h2>Tvoji podaci, jednom</h2>
+<p>Prompt savjetnika počinje s njima, pa je intervju kraći. Ništa što upišeš ne izlazi iz tvog preglednika. Izostavi što ne želiš dijeliti.</p>
+<label for="f-job">Tvoj posao i struka<span class="hint">Na primjer, „knjigovođa u građevinskoj firmi”.</span></label>
+<input id="f-job" type="text"/>
+<label for="f-skills">Što radiš dobro<span class="hint">Što te kolege pitaju.</span></label>
+<input id="f-skills" type="text"/>
+<label for="f-interests">Tvoji interesi</label>
+<input id="f-interests" type="text"/>
+<label for="f-hours">Koliko sati tjedno možeš dati<span class="hint">Ovaj plan je složen za 5 do 10.</span></label>
+<input id="f-hours" type="text"/>
+<label for="f-goal">Tvoj cilj (nije obavezno)<span class="hint">Na primjer, „drugi prihod uz plaću”.</span></label>
+<input id="f-goal" type="text"/>
+<label for="f-budget">Početni budžet (nije obavezno)</label>
+<input id="f-budget" type="text"/>
+<button class="btn small" type="button" id="f-clear">Obriši polja</button>
+</div>
 <div class="card">
-<h2><span class="num">1</span>Tvoj plan za 100 dana</h2>
-<p>Zalijepi Claudeu prompt iz reela i odgovaraj na jedno po jedno pitanje:</p>
-<div class="p">„Ponašaj se kao realističan savjetnik za online posao. Počni tako da me intervjuiraš, jedno po jedno pitanje, o mom trenutnom zaposlenju, stručnim vještinama, dosadašnjem iskustvu, interesima, slobodnom vremenu tjedno, financijskim ciljevima i početnom budžetu. Kad shvatiš moju situaciju, napravi jednostavan plan online posla koji mogu razvijati sljedećih 100 dana, a da zadržim posao. Plan mora obuhvatiti: što bih trebao prodavati ili preporučivati; kojoj publici točno trebam pomagati; gdje mogu doći do potencijalnih kupaca na internetu; koje ključne vještine trebam razviti; kako najbolje iskoristiti samo 5–10 sati tjedno; praktičan put, korak po korak, do prvog kupca koji plaća. Neka sve bude realno. Ne predlaži da dam otkaz, da puno trošim prije nego što provjerim ideju, ni da se predstavljam kao stručnjak ako za to nemam iskustva.”</div>
-<p>Budi iskren o svojim satima i budžetu: plan je realan onoliko koliko su realni tvoji odgovori. Na kraju ga pitaj još jedno: „Koja je jedna stvar koju radim ovaj tjedan?”</p>
-<p class="tease">Kakav god plan dobiješ, u drugom tjednu udari u isti zid: ljudi te moraju vidjeti. Kako te vide uz posao od 8 do 16, o tome je baš <a href="/f/content">paket od 8 €</a>.</p>
+<h2>Prompt savjetnika iz reela</h2>
+<p class="when">Pokreni ga prvi, u novom razgovoru. Odgovaraj iskreno; plan je dobar koliko su dobri tvoji odgovori.</p>
+<div class="prompt" id="pc">Ponašaj se kao realističan savjetnik za online posao. Počni tako da me intervjuiraš, jedno po jedno pitanje, o mom trenutnom zaposlenju, stručnim vještinama, dosadašnjem iskustvu, interesima, slobodnom vremenu tjedno, financijskim ciljevima i početnom budžetu.
+Kad shvatiš moju situaciju, napravi jednostavan plan online posla koji mogu razvijati sljedećih 100 dana, a da zadržim posao.
+Plan mora obuhvatiti:
+što bih trebao prodavati ili preporučivati;
+kojoj publici točno trebam pomagati;
+gdje mogu doći do potencijalnih kupaca na internetu;
+koje ključne vještine trebam razviti;
+kako najbolje iskoristiti samo 5–10 sati tjedno;
+praktičan put, korak po korak, do prvog kupca koji plaća.
+Neka sve bude realno. Ne predlaži da dam otkaz, da puno trošim prije nego što provjerim ideju, ni da se predstavljam kao stručnjak ako za to nemam iskustva.</div>
+<button class="btn small copy" type="button" data-p="pc" data-d="1">Kopiraj</button>
+<p class="then"><span class="k">Napravi:</span> cijeli odgovor ostavi u tom razgovoru. Vraćat ćeš mu se na svakoj provjeri ispod.</p>
 </div>
-
 <div class="card">
-<h2><span class="num">2</span>Neka Claude piše kao ti (5 minuta)</h2>
-<p>Kopiraj tri obična teksta koja si ovaj tjedan napisao: poruku, mail, komentar. Ne najbolje, nego obične. Zalijepi ih Claudeu s ovim:</p>
-<div class="p">„Ovo su tri moja obična teksta. Opiši kako pišem: duljinu rečenica, riječi koje često koristim, ton i što nikad ne radim. Napiši to kao kratke upute koje ću lijepiti na vrh svakog zahtjeva.”</div>
-<p>Te upute zalijepi na vrh svakog prompta, pa i onoga iz lekcije 1.</p>
-<p class="tease">To je skraćena verzija. Iz „malo bolje” u „zvuči kao ja” pretvaraju je još tri koraka: popis zabranjenih riječi, redak koji AI obvezuje i test od 60 sekundi kojim provjeriš je li uspjelo. To je sustav 02 u <a href="/f/content">paketu</a>.</p>
+<h2>Prompt za provjeru</h2>
+<div class="prompt" id="pk">Dan je [DAN] mog plana od 100 dana. Evo što sam planirao, što sam stvarno napravio i što se dogodilo: [ZALIJEPI].
+Budi isti realističan savjetnik. Reci mi: 1) što radi, 2) što da prestanem raditi, 3) jednu promjenu za sljedećih 30 dana. Ako kasnim, smanji plan umjesto da mi kažeš da radim više sati. Ne predlaži da dam otkaz ni da trošim novac na nešto što još nije provjereno.</div>
+<button class="btn small copy" type="button" data-p="pk">Kopiraj</button>
 </div>
-
+<div class="card" id="c1">
+<p class="days">Dani 1–10</p>
+<h2><span class="num">1</span>Izaberi jedan smjer</h2>
+<p class="goal">Pokreni prompt savjetnika i izaberi JEDAN smjer iz plana.</p>
+<ul><li>Odgovori na svako pitanje, pa plan pročitaj dvaput.</li><li>Napiši jednu rečenicu: „Pomažem [kome] da postigne [rezultat].”</li><li>Sve ostale ideje zasad zanemari. Jedan smjer, 100 dana.</li></ul>
+<label class="done"><input type="checkbox" id="d1"/> Gotovo</label>
+</div>
+<div class="card" id="c2">
+<p class="days">Dani 11–20</p>
+<h2><span class="num">2</span>Pronađi jednu osobu</h2>
+<p class="goal">Znaj točno kome pomažeš i kako govori.</p>
+<ul><li>Opiši jednu osobu: posao, dob, što je drži budnom noću.</li><li>Skupi 20 izraza kojima opisuje svoj problem, iz komentara, grupa i foruma.</li><li>Traži od savjetnika da ih složi u 5 problema i označi onaj koji bi platila riješiti.</li></ul>
+<label class="done"><input type="checkbox" id="d2"/> Gotovo</label>
+</div>
+<div class="card" id="c3">
+<p class="days">Dani 21–30</p>
+<h2><span class="num">3</span>Provjeri prije nego što izradiš</h2>
+<p class="goal">Saznaj želi li to itko, prije nego što potrošiš ijednu večer na izradu.</p>
+<ul><li>Opiši ideju petorici ljudi koji odgovaraju opisu ili pitanje postavi javno.</li><li>Zapiši svako „to bih platio” i svako „baš i ne”.</li><li>Dan 30: pokreni prompt za provjeru s [DAN] = 30.</li></ul>
+<label class="done"><input type="checkbox" id="d3"/> Gotovo</label>
+</div>
+<div class="how">
+<span class="tag">Kako</span>
+<h3>The Small Exit · prva faza, provjera</h3>
+<p>Dijelovi 1 do 3, 6 i 8 korak po korak: pronađi proizvod koji se skriva u onome što već znaš, provjeri potražnju prije izrade i dođi do prvog kupca, u slijedu od 90 dana u četiri faze, složenom za ljude koji rade.</p>
+<a class="go" href="/f/ai">Pogledaj The Small Exit →</a>
+</div>
+<div class="card" id="c4">
+<p class="days">Dani 31–40</p>
+<h2><span class="num">4</span>Zatvori rupu u vještinama</h2>
+<p class="goal">Nauči minimum koji ti treba za isporuku, ne sve.</p>
+<ul><li>Uzmi jednu vještinu za koju plan kaže da ti nedostaje.</li><li>Na nju potroši pola tjednih sati, kroz pravi zadatak, ne kroz tečaj koji nikad ne završiš.</li><li>Napravi jednu malu stvar koja dokazuje da to znaš.</li></ul>
+<label class="done"><input type="checkbox" id="d4"/> Gotovo</label>
+</div>
+<div class="card" id="c5">
+<p class="days">Dani 41–50</p>
+<h2><span class="num">5</span>Postani vidljiv</h2>
+<p class="goal">Mjesto gdje te tvoja jedna osoba može naći.</p>
+<ul><li>Postavi profil: ime, obećanje u jednom retku, jedan link.</li><li>Objavi 10 puta. Bez lica je u redu.</li><li>Svaka objava odgovara na jedan od 20 izraza iz drugog dijela.</li></ul>
+<label class="done"><input type="checkbox" id="d5"/> Gotovo</label>
+</div>
+<div class="how">
+<span class="tag">Kako</span>
+<h3>AI Content Engine · sadržaj koji se gleda</h3>
+<p>Peti dio kako treba: psihologija pažnje, građenje prve rečenice, ocjena scenarija prije objave i Claude projekt postavljen kao tvoj pomoćnik za sadržaj.</p>
+<a class="go" href="/f/claude">Pogledaj Engine →</a>
+</div>
+<div class="card" id="c6">
+<p class="days">Dani 51–60</p>
+<h2><span class="num">6</span>Napravi malu ponudu</h2>
+<p class="goal">Najmanja verzija koja ispunjava obećanje.</p>
+<ul><li>Vodič, paket predložaka, alat ili usluga po fiksnoj cijeni.</li><li>Cijena niska, da se o njoj ne razmišlja dugo. Kasnije je možeš dići.</li><li>Dan 60: pokreni prompt za provjeru s [DAN] = 60.</li></ul>
+<label class="done"><input type="checkbox" id="d6"/> Gotovo</label>
+</div>
+<div class="card" id="c7">
+<p class="days">Dani 61–70</p>
+<h2><span class="num">7</span>Izgradi put</h2>
+<p class="goal">Od objave do tvoje ponude, bez tebe u sredini.</p>
+<ul><li>Izaberi riječ za komentar na svojim objavama.</li><li>Postavi automatsku poruku koja šalje besplatan poklon.</li><li>Poklon završava tvojom malom ponudom.</li></ul>
+<label class="done"><input type="checkbox" id="d7"/> Gotovo</label>
+</div>
+<div class="how">
+<span class="tag">Kako</span>
+<h3>Paket od 8 € · automatska poruka i doseg</h3>
+<p>Sedmi dio za trideset minuta: netko komentira riječ i tvoja poveznica mu je u inboxu za nekoliko sekundi, na besplatnom planu. Uz to jedan broj koji pokazuje vide li tvoje objave stranci uopće.</p>
+<a class="go" href="/f/content">Pogledaj paket →</a>
+</div>
+<div class="card" id="c8">
+<p class="days">Dani 71–80</p>
+<h2><span class="num">8</span>Tvoj prvi kupac</h2>
+<p class="goal">Pitaj one koji su već rekli da.</p>
+<ul><li>Vrati se svima iz trećeg dijela koji su rekli „to bih platio”.</li><li>Ponudu napravi izravno, jednom porukom svakome.</li><li>Zapiši svaki prigovor. Svaki je buduća objava.</li></ul>
+<label class="done"><input type="checkbox" id="d8"/> Gotovo</label>
+</div>
+<div class="card" id="c9">
+<p class="days">Dani 81–90</p>
+<h2><span class="num">9</span>Isporuči i poboljšaj</h2>
+<p class="goal">Neka prvom kupcu bude drago što je platio.</p>
+<ul><li>Isporuči više nego što si obećao.</li><li>Pitaj što je bilo najkorisnije, a što je nedostajalo.</li><li>Dan 90: pokreni prompt za provjeru s [DAN] = 90.</li></ul>
+<label class="done"><input type="checkbox" id="d9"/> Gotovo</label>
+</div>
+<div class="card" id="c10">
+<p class="days">Dani 91–100</p>
+<h2><span class="num">10</span>Ponovi ono što je radilo</h2>
+<p class="goal">Više onoga što ti je donijelo prvog kupca.</p>
+<ul><li>Pronađi odakle je došao tvoj prvi kupac.</li><li>Tamo stavi većinu sati idući mjesec.</li><li>Traži od savjetnika sljedećih 100 dana, počevši od tvojih rezultata.</li></ul>
+<label class="done"><input type="checkbox" id="d10"/> Gotovo</label>
+</div>
+<button class="btn" type="button" id="printplan">Ispiši plan na jednoj stranici</button>
+<h2 style="margin-top:36px">Online poslovni model na kojem radim</h2>
+<p>To je reel obećao. U jednom retku:</p>
+<p class="chain"><b>Objava</b> zaustavi pravu osobu → <b>ona komentira riječ</b> → <b>automatska poruka</b> pošalje besplatan poklon → <b>poklon</b> pokaže da znaš o čemu govoriš → <b>mali proizvod</b> riješi jedan problem → <b>sljedeći korak</b> za one koji žele više, i sve to radi dok si ti na poslu.</p>
+<p>Cijeli stroj, postaju po postaju, je u mom besplatnom treningu za početnike: <a href="/poklon/start">kako posao na internetu stvarno radi →</a></p>
 <div class="card">
-<h2><span class="num">3</span>Prva rečenica ima samo jedan posao</h2>
-<p>Ne prodaje i ne objašnjava. Zaustavlja palac. Piši o situaciji u kojoj je tvoj čovjek upravo sada. Mali istiniti broj pobjeđuje velik i okrugao.</p>
-<p class="tease">U paketu je prompt koji piše deset prvih rečenica za tvoju publiku, tri testa kojima izabereš jednu za manje od minute i tri oblika prve rečenice koji stvarno prodaju. Sustav 03 u <a href="/f/content">paketu od 8 €</a>.</p>
+<h2>Kako sam to napravio ja <span class="muted" style="font-size:1rem">(nije obavezno)</span></h2>
+<p>Završio sam poslijediplomski specijalistički studij Marketing posebnih područja na Ekonomskom fakultetu u Osijeku, s fokusom na digitalni marketing. Programirati nisam znao. Uočio sam da malim obrtnicima, paušalistima, nedostaje džepno knjigovodstvo povezano s e-Računom od FINA-e, i uz pomoć Claudea sam ga isprogramirao u 30 dana. To je <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>.</p>
+<p>Imam 57 godina, još radim od 8 do 16 i zadao sam si datum odlaska s tog posla: 31. 12. 2027. Ovaj plan i sam slijedim.</p>
 </div>
-
-<div class="card">
-<h2><span class="num">4</span>Riječ u komentaru, poruka u inboxu</h2>
-<p>Upravo si to doživio: napisao si TRENING ispod reela i poruka je stigla sama, bez mene. Tako do tebe dolaze ljudi koje tvoja tema zanima, i to dok si na poslu.</p>
-<p class="tease">Ovo isto možeš postaviti za trideset minuta. Sustav 05 u <a href="/f/content">paketu</a>.</p>
+<section class="tools" id="alati">
+<h2>Tri alata, jedan redoslijed</h2>
+<p>Ne trebaš sva tri večeras. Trebaš sljedeći.</p>
+<div class="rung">
+<span class="tag">Kreni odavde</span>
+<h3>Paket od 8 €</h3>
+<p>Neka te vide dok slijediš plan: broj koji pokazuje vide li te stranci, datoteka glasa, rutina za prvu rečenicu, mjesec objava u jednom sjedenju i automatska poruka. Osam sustava, bez kamere.</p>
+<a class="btn" href="/f/content">Pogledaj paket →</a>
 </div>
-
-<div class="card">
-<h2><span class="num">5</span>Tvojih 5–10 sati tjedno</h2>
-<p>Plan će ti reći 5–10 sati tjedno. Evo kako ih troši paket: dvije večeri i jedno nedjeljno jutro za postavljanje, zatim oko dvadeset minuta dnevno. Objavljuj svaki dan i gledaj spremanja, a ne lajkove. Većina odustane nakon prvog mjeseca jer odlučuje po raspoloženju.</p>
-<p class="tease">Datumi provjere, tri broja i jedno pravilo kad nastaviti, a kad promijeniti smjer: sustav 08 u <a href="/f/content">paketu od 8 €</a>.</p>
+<div class="rung">
+<span class="tag">Kad želiš da svaka objava radi namjerno</span>
+<h3>AI Content Engine</h3>
+<p>Neka objave iz tvog plana rade namjerno: psihologija pažnje, prve rečenice, ocjena scenarija i Claude projekt koji planira i provjerava tvoj sadržaj.</p>
+<a class="btn" href="/f/claude">Pogledaj Engine →</a>
 </div>
-
-<a class="btn" href="/f/content">Uzmi svih osam — 8 € →</a>
-
-<h2>Što još NIJE u ovom treningu, a jest u paketu</h2>
-<ul>
-<li>jedan broj koji pokazuje vide li tvoje objave stranci, i četiri stvari koje ga gase;</li>
-<li>trideset objava, napisanih i zakazanih jednog nedjeljnog jutra;</li>
-<li>stupac koji Ads Manager skriva i tvoj stvarni trošak po pratitelju.</li>
-</ul>
-
-<h2>I dva bonusa kojih nema na prodajnoj stranici</h2>
-<ul>
-<li><span class="k">Dnevna priča:</span> Instagram priče, mjesto gdje ljudi koji te već prate stvarno kupuju. Četiri minute ujutro.</li>
-<li><span class="k">Izađi iz sjene:</span> sve u paketu radi bez lica. Ako jednog dana poželiš pokazati više, vodi te kroz četiri koraka: ruke, glas, prisutnost, lice. Tvojim tempom.</li>
-</ul>
-
-<p class="big"><strong>Osam sustava i dva bonusa za 8 €.</strong> Euro po sustavu, a bonusi su gratis. Manje od jedne pizze.</p>
-<p><strong>Rizik je na meni.</strong> Primijeni barem tri od osam sustava. Ako ti nijedan ništa ne uštedi, pošalji mi mail s onim što si probao i vraćam svaki cent, bez rasprave.</p>
-<p>PDF stiže odmah nakon plaćanja, na mobitel. Možeš krenuti večeras.</p>
-<a class="btn" href="/f/content">Uzmi svih osam — 8 € →</a>
-
-<p><strong>P.S.</strong> Ako nemaš vremena za svih pet lekcija, preskoči ih. Uzmi <a href="/f/content">paket</a> i kreni od datoteke glasa: pet minuta, večeras.</p>
-
-<p class="muted"><em>Rezultati nisu zajamčeni. Ovo je način rada, a ne obećanje zarade.</em></p>
-
+<div class="rung">
+<span class="tag">Kad si spreman prodavati</span>
+<h3>The Small Exit</h3>
+<p>100 dana kao gotov put: provjera, izrada, prodaja i automatizacija, slijed od 90 dana u četiri faze, složen za ljude koji zadržavaju posao.</p>
+<a class="btn" href="/f/ai">Pogledaj The Small Exit →</a>
+</div>
+<p>Svaki ima jamstvo povrata novca od 30 dana. Rizik je na meni, trud je na tebi.</p>
+</section>
+<p class="muted"><em>Rezultati se razlikuju od osobe do osobe. Stvaranje dodatnog izvora prihoda zahtijeva vrijeme, trud, isprobavanje i ustrajnost. Ovaj sadržaj služi u obrazovne svrhe i ne jamči zaradu ni određene rezultate.</em></p>
 <footer>Ovo je besplatno. Za sljedeću lekciju zaprati <a href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">@mojbiznisonline</a>.</footer>
+<div id="onepage"><h2>Moj plan za 100 dana</h2><table><tr><th>Dani</th><th>Cilj</th><th>Gotovo</th></tr><tr><td>1–10</td><td><b>Izaberi jedan smjer</b><br/>Pokreni prompt savjetnika i izaberi JEDAN smjer iz plana.</td><td>☐</td></tr><tr><td>11–20</td><td><b>Pronađi jednu osobu</b><br/>Znaj točno kome pomažeš i kako govori.</td><td>☐</td></tr><tr><td>21–30</td><td><b>Provjeri prije nego što izradiš</b><br/>Saznaj želi li to itko, prije nego što potrošiš ijednu večer na izradu.</td><td>☐</td></tr><tr><td>31–40</td><td><b>Zatvori rupu u vještinama</b><br/>Nauči minimum koji ti treba za isporuku, ne sve.</td><td>☐</td></tr><tr><td>41–50</td><td><b>Postani vidljiv</b><br/>Mjesto gdje te tvoja jedna osoba može naći.</td><td>☐</td></tr><tr><td>51–60</td><td><b>Napravi malu ponudu</b><br/>Najmanja verzija koja ispunjava obećanje.</td><td>☐</td></tr><tr><td>61–70</td><td><b>Izgradi put</b><br/>Od objave do tvoje ponude, bez tebe u sredini.</td><td>☐</td></tr><tr><td>71–80</td><td><b>Tvoj prvi kupac</b><br/>Pitaj one koji su već rekli da.</td><td>☐</td></tr><tr><td>81–90</td><td><b>Isporuči i poboljšaj</b><br/>Neka prvom kupcu bude drago što je platio.</td><td>☐</td></tr><tr><td>91–100</td><td><b>Ponovi ono što je radilo</b><br/>Više onoga što ti je donijelo prvog kupca.</td><td>☐</td></tr></table></div>
 </main>
+<script>
+var CFG={"prefix": "mb_tr_", "labels": {"f-job": "Posao i struka", "f-skills": "Što radim dobro", "f-interests": "Interesi", "f-hours": "Sati tjedno", "f-goal": "Cilj", "f-budget": "Početni budžet"}, "head": "MOJI PODACI (pitaj samo ono što nedostaje):", "copied": "Kopirano", "prog": "dijelova gotovo", "all": "Svih deset dijelova je gotovo. Sad isplaniraj sljedećih 100 dana, počevši od onoga što ti je donijelo prvog kupca."};
+(function(){
+  var st=null; try{st=window.localStorage}catch(e){}
+  function g(id){return document.getElementById(id)}
+  function get(k){try{return st?st.getItem(CFG.prefix+k):null}catch(e){return null}}
+  function put(k,v){try{st&&st.setItem(CFG.prefix+k,v)}catch(e){}}
+  var fids=[];for(var f in CFG.labels){fids.push(f);}
+  for(var i=0;i<fids.length;i++){(function(id){var el=g(id);var v=get(id);if(v)el.value=v;el.addEventListener('input',function(){put(id,el.value)});})(fids[i]);}
+  g('f-clear').addEventListener('click',function(){for(var i=0;i<fids.length;i++){g(fids[i]).value='';put(fids[i],'');}});
+  function prog(){var n=0;for(var i=1;i<=10;i++){var c=g('d'+i).checked;if(c)n++;g('c'+i).className=c?'card is-done':'card';}
+    g('pbar').style.width=(n*10)+'%';g('ptext').textContent=n===10?CFG.all:(n+' / 10 '+CFG.prog);}
+  for(var j=1;j<=10;j++){(function(k){var d=g('d'+k);d.checked=get('d'+k)==='1';d.addEventListener('change',function(){put('d'+k,d.checked?'1':'0');prog();});})(j);}
+  prog();
+  g('printplan').addEventListener('click',function(){window.print();});
+  function details(){var l=[];for(var i=0;i<fids.length;i++){var v=g(fids[i]).value.trim();if(v)l.push(CFG.labels[fids[i]]+': '+v);}return l.length?CFG.head+'\n'+l.join('\n')+'\n\n':'';}
+  function fallback(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);}
+  function done(btn){var s=btn.nextElementSibling;if(!s||s.className!=='ok'){s=document.createElement('span');s.className='ok';btn.parentNode.insertBefore(s,btn.nextSibling);}s.textContent=CFG.copied;setTimeout(function(){s.textContent=''},2000);}
+  var bs=document.querySelectorAll('.copy');
+  for(var k=0;k<bs.length;k++){(function(b){b.addEventListener('click',function(){var t=g(b.getAttribute('data-p')).textContent;if(b.getAttribute('data-d'))t=details()+t;
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done(b)},function(){fallback(t);done(b);});}else{fallback(t);done(b);}});})(bs[k]);}
+})();
+</script>
 </body>
 </html>
