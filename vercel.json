@@ -43,6 +43,16 @@
       "source": "/hvala.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/f/vodici",
+      "destination": "/f/content",
+      "permanent": false
+    },
+    {
+      "source": "/d/pbk-aee296edc666/Tvoje_Instagram_objave_bez_pokazivanja_lica.pdf",
+      "destination": "/d/pbk-aee296edc666/Poslije_posla.pdf",
+      "permanent": false
     }
   ]
 }
