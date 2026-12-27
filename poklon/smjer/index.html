@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Ideje treba testirati, a ne samo sanjati | mojbiznis.online</title>
+<meta name="description" content="Pet promptova s kojima iz onoga što već znaš izvučeš jednu ideju za online biznis i provjeriš je sa stvarnim ljudima."/>
+<meta name="robots" content="noindex"/>
+<meta name="theme-color" content="#F6EFE2"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#F6EFE2;--paper:#FFFBF5;--text:#141414;--wine:#581923;--wine-hover:#6B2130;--on-wine:#F6EFE2;--muted:#5E5E5E;--line:rgba(0,0,0,.12);
+--serif:'Newsreader',Georgia,serif;--sans:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+.bar{background:var(--wine);color:var(--on-wine);text-align:center;padding:12px 16px;font-weight:600}
+.bar a{text-decoration:none}.bar a:hover{text-decoration:underline}
+main{max-width:640px;margin:0 auto;padding:32px 16px 56px}
+h1{color:var(--wine);font-family:var(--serif);font-weight:500;font-size:2.2rem;line-height:1.15;margin:0 0 12px}
+h2{color:var(--wine);font-family:var(--serif);font-weight:500;font-size:1.45rem;line-height:1.25;margin:0 0 10px}
+p{margin:0 0 12px}.muted{color:var(--muted)}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px 18px 14px;margin:18px 0;background:var(--paper)}
+.num{display:inline-block;min-width:2rem;color:var(--muted);font-family:var(--serif)}
+.k{font-weight:600}
+.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px;border:0;font:inherit;cursor:pointer}
+.btn:hover{background:var(--wine-hover)}
+.btn.small{padding:8px 14px;font-size:.95rem;margin:4px 0 8px}
+.rule{border-left:3px solid var(--wine);padding:6px 0 6px 14px;margin:28px 0}
+ol,ul{margin:0 0 12px;padding-left:1.3rem}li{margin:0 0 6px}
+.when{color:var(--muted);font-size:.97rem;margin:0 0 8px}
+.prompt{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-size:.98rem;line-height:1.5;margin:0 0 6px}
+.form label{display:block;font-weight:600;margin:12px 0 4px}
+.form .hint{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+.form input,.form textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.form textarea{min-height:84px}
+.ok{color:var(--wine);font-weight:600;margin-left:8px}
+.big{font-size:1.15rem}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
+
+.part{color:var(--muted);font-family:var(--sans);font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:36px 0 4px}
+.then{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px}
+.opt{border:1px solid var(--line);border-radius:10px;padding:12px;margin:12px 0;background:#fff}
+.opt input{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin:0 0 8px}
+.crit{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:6px 0;font-size:.97rem}
+.crit select{font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.tot{font-weight:600;text-align:right;margin-top:6px}
+.opt.win{border:2px solid var(--wine)}
+.result{font-weight:600;color:var(--wine);margin:10px 0 4px}
+
+.how{border:2px solid var(--wine);border-radius:14px;padding:16px 18px 10px;margin:18px 0 8px;background:var(--paper)}
+.how .tag,.rung .tag{display:block;color:var(--wine);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 4px}
+.how h3,.rung h3{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--wine);margin:0 0 8px}
+.how .go{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:10px;margin:4px 0 8px}
+.how .go:hover{background:var(--wine-hover)}
+.tools{margin:40px 0 8px}
+.rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px 10px;margin:12px 0;background:#fff}
+.rung .price{font-family:var(--serif);font-size:1.45rem;color:var(--wine);margin:0 0 2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Ideje treba testirati, a ne samo sanjati</h1>
+<p>Ako ti je večeras glava puna posla, ne treba ti još jedna lista zadataka. Treba ti jedan smjer.</p>
+<p>Danas nećemo tražiti „ideju za biznis”.</p>
+<p>Umjesto potrage, razmotrit ćemo ono što već znaš, ono u čemu si stručan ili imaš iskustvo. To je ono za što si već na stotine puta odgovorio ili dao savjet. Upravo ćemo to provjeriti na način da saznamo postoji li za to ikakav interes i možemo li to pretvoriti u prvu ponudu.</p>
+<p>Bez velikih obećanja. Bez „samo kreni”. Izvest ćemo to da izgleda kao samo još jedan razgovor uz kavu, uz nekoliko dobrih pitanja. To možemo smatrati prvim korakom, koji, ako hoćeš, može stati u ovaj tjedan.</p>
+<p>Na kraju ćeš imati jednu testiranu pretpostavku koja ti odgovara, način da je provjeriš sa stvarnim ljudima, a potom možda i prvu ponudu koju možeš sažeti u jednu rečenicu, kao i jedan zadatak u kalendaru.</p>
+<p>Ako se pretpostavka ne potvrdi, i to je dobra vijest. Umjesto da si mjesece potrošio u krivom smjeru, na samom početku si saznao da treba oprobati nešto drugo. Vrijeme je dragocjenost.</p>
+<div class="card">
+<h2>Kako ćemo ovo obaviti</h2>
+<p>Kada nakon napornog radnog dana smogneš malo vremena i ako ti je preostalo još samo malo koncentracije, obavi jedan razgovor s Claudeom ili ChatGPT-jem. Za to ne trebaš znati programirati i ne moraš imati pretplate. Jednostavno klikni na <a href="https://claude.ai" rel="noopener" target="_blank">claude.ai</a> ili <a href="https://chatgpt.com" rel="noopener" target="_blank">chatgpt.com</a>, otvori alat, kopiraj dolje prikazani prvi prompt u dijaloški okvir i kopiraj odgovor. Potom učini isto s preostalim promptovima redom u istom razgovoru i kopiraj odgovore.</p>
+<p><span class="k">Prije prvog prompta napiši kratko:</span></p>
+<ul>
+<li>čime se trenutno baviš/što radiš (da bi mogao plaćati račune),</li>
+<li>koliko godina iskustva u tome poslu imaš,</li>
+<li>što primjećuješ da ti ide dobro (kako bi narod rekao „ide mi od ruke”),</li>
+<li>koliko sati tjedno možeš odvojiti za pokušaj učenja nečeg novog i, ako želiš,</li>
+<li>u kojem gradu živiš.</li>
+</ul>
+</div>
+<div class="card">
+<h2>PROMPT 1: Tri pretpostavke za online biznis (temeljeno na tvojim prednostima)</h2>
+<div class="prompt" id="p1">Radim od 8 do 16. Želim naći jednu realnu mogućnost za dodatni prihod. Evo mog iskustva: [upiši struku, godine iskustva, što radiš dobro i koliko sati tjedno možeš dati]. Predloži mi tri mogućnosti za online biznis koje proizlaze iz onoga što već znam. Za svaku napiši: kome bi koristila, što konkretno nudim i zašto mi baš ta prilika odgovara. Poredaj ih od najlakše za prvi test do zahtjevnije. Ne izmišljaj brojke.</div>
+<button class="btn small copy" type="button" data-p="p1">Kopiraj</button>
+<p>Uzmi te tri prilike i daj svakoj ocjenu od 1 do 5:</p>
+<ul>
+<li>Pristaje mom iskustvu.</li>
+<li>Netko bi to mogao platiti.</li>
+<li>Mogu to raditi poslije posla.</li>
+<li>Želim to raditi barem mjesec dana.</li>
+</ul>
+<p>Zbroji. Nemoj birati samo po tome što zvuči unosno. Biraj po tome što možeš testirati.</p>
+</div>
+<div class="how">
+<p>Ako ti se ovdje javi pitanje „kako da me ljudi uopće primijete dok ovo gradim?”, u Paketu „Poslije posla” je osam kratkih sustava za Instagram: doseg, datoteka s tvojim izričajem, uvodne rečenice, objave za 30 dana stvorene u jednoj sesiji i kako slati automatizirane odgovore na komentare posjetitelja. Objave na Instagramu možeš kreirati s prikazivanjem svoga lica ili bez.</p>
+<p>Ovaj vodič trebaš shvatiti kao recept za kolač. Doslovno ga primjenjuj. Vrijednost mu je daleko veća od 8 €, ali dobivaš ga za 8 € s jamstvom povrata novca od 30 dana, samo za ovaj proizvod.</p>
+<a class="go" href="/f/content">Pogledaj Paket „Poslije posla” →</a>
+</div>
+<div class="card">
+<h2>PROMPT 2: Provjeri pretpostavku/priliku prije nego što išta napraviš</h2>
+<div class="prompt" id="p2">Moja prilika za online biznis je: [upiši priliku]. Budi skeptičan prijatelj koji želi da uspijem. Odgovori mi: 1) tko bi za tu priliku zaista platio: zanimanje ili situacija, ne „svi”; 2) gdje mogu naći pet takvih ljudi ovaj tjedan, na internetu ili uživo; 3) koja tri pitanja da im postavim prije nego bilo što napravim; 4) koji odgovor znači da od ove prilike trebam odustati. Ako nešto ne znaš, reci da ne znaš.</div>
+<button class="btn small copy" type="button" data-p="p2">Kopiraj</button>
+<p>Pošalji ta tri pitanja za pet ljudi. Ništa trenutno ne prodaješ. Jednostavno pitaš što misle.</p>
+<p>Ako nitko u tome ne prepozna rješenje za problem ili zadovoljenje potrebe, prekriži to. To nije neuspjeh. To je provjera napravljena s ciljem brisanja zabluda, prije nego što su ti otišli mjeseci uzalud i u krivome smjeru.</p>
+</div>
+<div class="card">
+<h2>PROMPT 3: Prva ponuda u jednoj rečenici</h2>
+<div class="prompt" id="p3">Za priliku [upiši priliku] napiši moju prvu ponudu u jednoj rečenici: za koga je, što dobiva i do kada. Zatim mi daj tri veličine te ponude: malu, srednju i veću. Za svaku predloži početnu cijenu za test i objasni kako si došao do nje. Na kraju napiši kratku poruku za pet ljudi s kojima ću razgovarati. Poruka ne treba biti prodajna poruka. Ona ih treba upitati za mišljenje. Piši jednostavno i prijateljski, bez uskličnika.</div>
+<button class="btn small copy" type="button" data-p="p3">Kopiraj</button>
+<p>Kad imaš ponudu, potrebno je skrenuti pozornost na nju. To činiš Instagram objavama. Kako objavljivati na Instagramu je znanje koje se treba naučiti i vještina koju se mora savladati. Bez toga nema uspjeha.</p>
+<p>Ljudi na Instagramu su u potrazi za sobom (svojim vrijednostima, istomišljenicima, eventualno za malo zabave). Ali potraga se uglavnom pretvori u doom-skrolanje koje ih zatupi. Iz tog tupog stanja svijesti može ih trgnuti kvalitetna poruka tvoga kratkog videa.</p>
+</div>
+<div class="how">
+<p>Kako točno stvoriti sadržaj koji doom-skroleri neće preskočiti? Odgovor ti daje AI Content Engine, gdje je opisano upravo to: zašto će doom-skroleri zastati, pogledati jednom ili više puta tvoj video, lajkati ga, učiniti ono što im video poručuje, te podijeliti video s nekim kome žele dobro.</p>
+<p>Vrijednost sadržaja u AI Content Engineu je daleko veća od 48 €. Ako ne vjeruješ, odi na reklamnu stranicu i pogledaj što nudi.</p>
+<a class="go" href="/f/claude">AI Content Engine →</a>
+</div>
+<div class="card">
+<h2>PROMPT 4: Jedan korak koji trebaš obaviti ovaj tjedan</h2>
+<div class="prompt" id="p4">Moja prilika je [upiši priliku], a moja prva ponuda glasi [upiši ponudu]. Zadaj mi jednu aktivnost koja je izvediva u ovom tjednu, u manje od dva sata, da bih ovu ponudu mogao testirati sa stvarnim ljudima. Razloži je na jednostavne podaktivnosti. Za svaku podaktivnost reci kako mi AI može pomoći. Na kraju napiši što točno stavljam u kalendar.</div>
+<button class="btn small copy" type="button" data-p="p4">Kopiraj</button>
+<p>Upiši to u kalendar. Nema više „obavit ću kad stignem”. Umjesto toga staroga gubitničkog načina ponašanja, sada točno odredi dan i sat i obećaj si da ćeš to zaista učiniti.</p>
+</div>
+<div class="card">
+<h2>PROMPT 5: Ako želiš da ne ovisi samo o tvojim satima</h2>
+<div class="prompt" id="p5">Moja prilika je [upiši priliku]. Želim da jednog dana to ne ovisi samo o mojim satima. Predloži jedan mali digitalni proizvod koji bi mogao nastati iz ovoga: za koga je, koji problem rješava, što bi bilo unutra i kako da provjerim ima li ljudi za to prije nego što ga napravim. Ne izmišljaj brojke. Daj mi prvi korak za ovaj tjedan.</div>
+<button class="btn small copy" type="button" data-p="p5">Kopiraj</button>
+</div>
+<div class="how">
+<p>Ako si ambiciozniji i zaista želiš saznati kako izgleda oprobani cijeli put od provjere ideje preko stvaranja jake potražnje za digitalnim proizvodom koji se automatizirano prodaje dok si ti na redovitom poslu od 8 do 16, The Small Exit je proizvod koji ti treba.</p>
+<p>The Small Exit te vodi kroz cijeli proces izgradnje tvoga automatiziranog sustava za online prodaju tvoga proizvoda. U The Small Exitu je detaljno opisan proces tijekom kojeg se disciplinirano unutar roka od 90 dana moraju točno obaviti zadane aktivnosti. Čisti „Failure is not an option” pristup u četiri faze koji vrijedi nekoliko puta više od 68 €.</p>
+<p>No The Small Exit može biti tvoj za 68 €, a što sve nudi provjeri na stranici.</p>
+<a class="go" href="/f/ai">The Small Exit →</a>
+</div>
+<div class="card">
+<h2>Kako je vrijeme umjetne inteligencije pomoglo meni</h2>
+<p>Iako nisam programer, AI mi je pomogao izraditi računalnu aplikaciju. Uz pomoć AI-ja sam u oko 30 dana napravio <a href="https://kvik.hr" rel="noopener" target="_blank">kvik.hr</a>, aplikaciju za džepno knjigovodstvo malih obrtnika i paušalista, povezanu s e-Računom od FINA-e.</p>
+<p>S druge strane, iako imam diplomu poslijediplomskog specijalističkog studija marketinga na Ekonomskom fakultetu u Osijeku, bez AI-ja ne bih saznao ovoliko o digitalnom marketingu koliko znam danas. Nepobitna činjenica: u trenutku primanja diplome znao sam da je znanje koje sam tamo stekao zastarjelo, a moja diploma je samo papir. Nije krivo ni sveučilište, ni fakultet, ni profesori. Jednostavno, živimo u vremenu brzih promjena. Uhvati ih dok još možeš.</p>
+<p>Moja priča nije dokaz da će i tebi uspjeti. To je dokaz da se može početi bez diplome programera i diplome specijalista za zastarjeli marketing.</p>
+<p>Mnogi moji kolege grčevito se drže svojih radnih mjesta. Na ta radna mjesta su dospjeli ili preko veza ili zbog manjka skrupula i tek poneki (nekim čudom) na čestit način. No svima je zajedničko to da su kao preduvjet za natječaj morali poslati dokaz da su diplomirali. Dokaz da su savladali neko zastarjelo znanje. Zahtjevima budućnosti se fućka za njihovo nepotrebno zastarjelo znanje. Mjeri se jedino učinkovitost.</p>
+<p>Usprkos ovoj istini, jednako tako, većini je zajedničko da će za manje od 5 godina izgubiti taj posao jer će ih s njega istjerati AI. I opet, umjesto da SADA uhvate val i nauče kako uz pomoć AI-ja postati učinkovit, oni će i dalje tih nekoliko preostalih godina doom-skrolati, sve dok jednog dana ne budu na ulici.</p>
+</div>
+<h2>Zadnja rečenica</h2>
+<p>Večeras ne trebaš sve. Trebaš sljedeće: jedan prompt, jedan odgovor, jedan razgovor. Ako se prilika potvrdi, imaš smjer za sljedećih mjesec dana. Ako ne, imaš mirniju glavu i vrijeme koje nije otišlo na pogrešnu stvar.</p>
+<p class="muted"><em>Procjene plaće i savjeti koje daje AI mogu biti netočni. Važne podatke provjeri u pouzdanim izvorima. Dodatni prihod traži vrijeme, učenje i dosljednost. Rezultati i zarada nisu zajamčeni.</em></p>
+</main>
+<script>
+(function(){
+  function fallback(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);}
+  function done(b){var s=b.nextElementSibling;if(!s||s.className!=='ok'){s=document.createElement('span');s.className='ok';b.parentNode.insertBefore(s,b.nextSibling);}s.textContent='Kopirano';setTimeout(function(){s.textContent=''},2000);}
+  var bs=document.querySelectorAll('.copy');
+  for(var k=0;k<bs.length;k++){(function(b){b.addEventListener('click',function(){
+    var t=document.getElementById(b.getAttribute('data-p')).textContent;
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done(b)},function(){fallback(t);done(b);});}
+    else{fallback(t);done(b);}
+  });})(bs[k]);}
+})();
+</script>
+</body>
+</html>
