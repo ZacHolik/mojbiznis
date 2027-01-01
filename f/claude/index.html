@@ -2,65 +2,527 @@
 <html lang="hr">
 <head>
 <meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AI Content Engine | mojbiznis.online</title>
-<meta name="description" content="Sustav za sadržaj koji se gleda: psihologija pažnje i Claude postupak koji ti pomaže planirati, pisati i provjeriti objave prije nego što ih objaviš."/>
-<meta name="robots" content="noindex"/>
-<meta name="theme-color" content="#F6EFE2"/>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>AI Content Engine: sistem za stvaranje Instagram sadržaja | MojBiznis.online</title>
+<meta content="Sistem za stvaranje Instagram sadržaja koji privlači pažnju i kupce. Sedam lekcija, gotovi promptovi i datoteke za Claude. 39 €." name="description"/>
+<meta content="#F6EFE2" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="https://mojbiznis.online/f/claude" property="og:url"/>
+<meta content="AI Content Engine: sistem za stvaranje Instagram sadržaja | MojBiznis.online" property="og:title"/>
+<meta content="Sistem za stvaranje Instagram sadržaja koji privlači pažnju i kupce. Sedam lekcija, gotovi promptovi i datoteke za Claude. 39 €." property="og:description"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#F6EFE2;--paper:#FFFBF5;--text:#141414;--wine:#581923;--wine-hover:#6B2130;--on-wine:#F6EFE2;--muted:#5E5E5E;--line:rgba(0,0,0,.12);
---serif:'Newsreader',Georgia,serif;--sans:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
-a{color:inherit}
-.bar{background:var(--wine);color:var(--on-wine);text-align:center;padding:12px 16px;font-weight:600}
-.bar a{text-decoration:none}.bar a:hover{text-decoration:underline}
-main{max-width:640px;margin:0 auto;padding:32px 16px 56px}
-h1{color:var(--wine);font-family:var(--serif);font-weight:500;font-size:2.2rem;line-height:1.15;margin:0 0 12px}
-h2{color:var(--wine);font-family:var(--serif);font-weight:500;font-size:1.45rem;line-height:1.25;margin:0 0 10px}
-p{margin:0 0 12px}.muted{color:var(--muted)}
-.card{border:1px solid var(--line);border-radius:14px;padding:20px 18px 14px;margin:18px 0;background:var(--paper)}
-.num{display:inline-block;min-width:2rem;color:var(--muted);font-family:var(--serif)}
-.k{font-weight:600}
-.btn{display:inline-block;background:var(--wine);color:var(--on-wine);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;margin:6px 0 10px;border:0;font:inherit;cursor:pointer}
-.btn:hover{background:var(--wine-hover)}
-.btn.small{padding:8px 14px;font-size:.95rem;margin:4px 0 8px}
-.rule{border-left:3px solid var(--wine);padding:6px 0 6px 14px;margin:28px 0}
-ol,ul{margin:0 0 12px;padding-left:1.3rem}li{margin:0 0 6px}
-.when{color:var(--muted);font-size:.97rem;margin:0 0 8px}
-.prompt{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-size:.98rem;line-height:1.5;margin:0 0 6px}
-.form label{display:block;font-weight:600;margin:12px 0 4px}
-.form .hint{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
-.form input,.form textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
-.form textarea{min-height:84px}
-.ok{color:var(--wine);font-weight:600;margin-left:8px}
-.big{font-size:1.15rem}
-footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
+  :root {
+    --espresso: #141414;
+    --espresso-2: #1F1F1F;
+    --ink: #120F0E;
+    --wine: #581923;
+    --wine-hover: #6B2130;
+    --wine-card: #48141D;
+    --cream: #EBDDC4;
+    --cream-2: #DBD8D3;
+    --rose: #DE8A94;
+    --muted: #B0B0B0;
+    --line: rgba(235, 221, 196, 0.16);
+    /* Dvije nijanse "bijele kave" za svijetle dionice stranice */
+    --latte: #F4E9D8;
+    --latte-2: #E7D2A9;
+    --latte-line: rgba(88, 25, 35, 0.15);
+    --coffee: #1A1A1A;
+    --coffee-muted: #5E5E5E;
+    --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --sans: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --max: 1120px;
+  }
 
-.lead{font-size:1.15rem}
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--espresso);
+    color: var(--cream);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  p { margin: 0 0 1em; }
+  :focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+  section { padding: 72px 0; }
+  @media (min-width: 900px) {
+    .wrap { padding: 0 32px; }
+    section { padding: 112px 0; }
+  }
+
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--cream); color: var(--wine); padding: 10px 16px; z-index: 10;
+  }
+  .skip:focus { left: 12px; top: 12px; }
+
+  .eyebrow {
+    margin: 0 0 18px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rose);
+  }
+  h1, h2, h3 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    color: var(--cream-2);
+  }
+  h1 { font-size: clamp(2.6rem, 8.5vw, 5.2rem); }
+  h2 { font-size: clamp(2rem, 5.6vw, 3.3rem); }
+  h3 { font-size: clamp(1.45rem, 3vw, 1.8rem); line-height: 1.18; }
+  .lead { max-width: 36em; margin: 26px 0 0; font-size: clamp(1.1rem, 2.4vw, 1.3rem); }
+  .muted { color: var(--muted); }
+  .nowrap { white-space: nowrap; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 52px; padding: 14px 26px;
+    border: 1.5px solid transparent; border-radius: 999px;
+    font-family: var(--sans); font-size: 1rem; font-weight: 600; line-height: 1.2;
+    text-decoration: none; text-align: center;
+    transition: background-color .2s, border-color .2s, color .2s;
+  }
+  .btn-primary { background: var(--wine); border-color: var(--wine); color: var(--cream); }
+  .btn-primary:hover { background: var(--wine-hover); border-color: var(--wine-hover); }
+  .consent { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 0; max-width: 520px; font-size: 0.88rem; line-height: 1.45; color: var(--muted); cursor: pointer; }
+  .consent input { margin-top: 3px; width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--rose); }
+  .consent a { color: inherit; text-decoration: underline; }
+  .consent.err { color: var(--rose); outline: 2px solid var(--rose); outline-offset: 6px; border-radius: 4px; }
+  .final .consent { color: rgba(235, 221, 196, 0.85); margin-left: auto; margin-right: auto; text-align: left; }
+  .btn-outline { background: transparent; border-color: rgba(235, 221, 196, 0.5); color: var(--cream); }
+  .btn-outline:hover { border-color: var(--cream); }
+  .btn-cream { background: var(--cream); border-color: var(--cream); color: var(--wine); }
+  .btn-cream:hover { background: #F4E9D6; border-color: #F4E9D6; }
+  .btn-small { min-height: 42px; padding: 9px 18px; font-size: 0.92rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .note { margin: 16px 0 0; font-size: 0.92rem; color: var(--muted); }
+
+  /* Zaglavlje */
+  .site-header { padding: 20px 0; }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .wordmark { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; color: var(--cream-2); text-decoration: none; }
+  .header-links { display: flex; align-items: center; gap: 22px; }
+  .header-links .plain { display: none; font-size: 0.95rem; color: var(--muted); text-decoration: none; }
+  .header-links .plain:hover { color: var(--cream); }
+  @media (min-width: 700px) { .header-links .plain { display: inline; } }
+
+  /* Hero */
+  .hero { padding: 48px 0 88px; }
+  @media (min-width: 900px) { .hero { padding: 88px 0 128px; } }
+  .hero h1 { max-width: 13em; }
+  .how { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 12px; max-width: 34em; }
+  .how li { display: flex; align-items: baseline; gap: 14px; font-size: 1.08rem; }
+  .how-num { flex: 0 0 auto; min-width: 1.1em; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: var(--rose); }
+
+  /* Izjava */
+  .statement-band { background: var(--ink); padding: 64px 0; }
+  @media (min-width: 900px) { .statement-band { padding: 88px 0; } }
+  .statement {
+    max-width: 24em; margin: 0 auto; text-align: center;
+    font-family: var(--serif); font-style: italic; font-weight: 400;
+    font-size: clamp(1.45rem, 3.6vw, 2.2rem); line-height: 1.35; color: var(--cream-2);
+  }
+
+  /* Dokaz: kvik */
+  .proof { background: var(--latte); color: var(--coffee); }
+  .proof .eyebrow { color: var(--wine); }
+  .proof h2 { color: var(--espresso); max-width: 13em; }
+  .proof .lead { color: var(--coffee); }
+  .proof .muted { color: var(--coffee-muted); }
+  .proof-grid { display: grid; gap: 8px; }
+  .proof-grid > div { min-width: 0; }
+  @media (min-width: 900px) {
+    .proof-grid { grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+    .proof-lead { margin-top: 34px; }
+  }
+  .facts { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--latte-line); }
+  .facts li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--latte-line); }
+  .facts span:first-child { color: var(--coffee-muted); white-space: nowrap; }
+  .facts span:last-child { text-align: right; }
+
+  .shots {
+    display: grid; grid-auto-flow: column; grid-auto-columns: 82%;
+    gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 20px;
+    margin: 48px -20px 0; padding: 0 20px 8px;
+  }
+  @media (min-width: 900px) {
+    .shots { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); gap: 22px; overflow: visible; margin: 64px 0 0; padding: 0; }
+    .shot img { max-height: 600px; object-fit: cover; object-position: top center; }
+  }
+  .shot { margin: 0; scroll-snap-align: start; }
+  .shot a { display: block; border-radius: 14px; }
+  .shot img { width: 100%; height: auto; aspect-ratio: 25 / 26; object-fit: cover; object-position: top center; border-radius: 14px; border: 1px solid var(--latte-line); background: var(--latte-2); }
+  .shot-placeholder {
+    display: none; aspect-ratio: 1 / 1;
+    align-items: center; justify-content: center; text-align: center;
+    padding: 18px; border: 1.5px dashed rgba(88, 25, 35, 0.3); border-radius: 14px;
+    background: var(--latte-2); color: var(--coffee-muted); font-size: 0.9rem; line-height: 1.45;
+  }
+  .shot.is-empty .shot-placeholder { display: flex; }
+  .shot figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--coffee-muted); }
+  .proof-close { margin-top: 32px; }
+
+  /* Tri koraka */
+  .steps-intro { max-width: 34em; margin: 22px 0 0; }
+  .cards { display: grid; gap: 18px; margin-top: 48px; }
+  @media (min-width: 900px) { .cards { grid-template-columns: repeat(3, 1fr); gap: 22px; } }
+  .card {
+    position: relative; display: flex; flex-direction: column;
+    padding: 30px 26px 28px; border: 1px solid var(--line); border-radius: 18px;
+    background: var(--espresso-2);
+  }
+  .card.is-entry { border-color: rgba(222, 138, 148, 0.55); }
+  .badge {
+    position: absolute; top: -13px; right: 22px;
+    padding: 4px 12px; border-radius: 999px;
+    background: var(--rose); color: var(--ink);
+    font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  .step-num { font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--rose); }
+  .step-label { margin: 12px 0 10px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  .card h3 { margin-bottom: 18px; }
+  .product-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 12px; margin: 0 0 12px; font-weight: 600; color: var(--cream); }
+  .product-line .price { color: var(--rose); }
+  .card p.desc { color: var(--cream); }
+  .card .more { margin-top: auto; padding-top: 10px; }
+  .text-link { font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(235, 221, 196, 0.45); padding-bottom: 2px; }
+  .text-link:hover { border-bottom-color: var(--cream); }
+
+  .start {
+    display: grid; gap: 22px; margin-top: 22px;
+    padding: 32px 26px; border-radius: 18px; background: var(--wine-card);
+  }
+  @media (min-width: 900px) { .start { grid-template-columns: 1fr auto; align-items: center; padding: 40px 44px; gap: 40px; } }
+  .start h3 { margin-bottom: 10px; }
+  .start p { margin: 0; max-width: 36em; }
+
+  /* Što se mijenja */
+  .changes { background: var(--ink); }
+  .change-list { list-style: none; margin: 44px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .change-list li { display: grid; gap: 6px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .change-list .from { color: var(--muted); }
+  .change-list .to { font-family: var(--serif); font-size: clamp(1.2rem, 2.6vw, 1.45rem); line-height: 1.3; color: var(--cream-2); }
+  .change-list .to::before { content: "→ "; color: var(--rose); font-family: var(--sans); }
+  .change-list .arrow { display: none; }
+  @media (min-width: 900px) {
+    .change-list li { grid-template-columns: 1fr 48px 1fr; align-items: baseline; gap: 16px; }
+    .change-list .arrow { display: block; color: var(--rose); text-align: center; }
+    .change-list .to::before { content: none; }
+  }
+
+  /* Za koga */
+  .fit { background: var(--latte); color: var(--coffee); }
+  .fit .eyebrow { color: var(--wine); }
+  .fit h2 { color: var(--espresso); }
+  .fit-grid { display: grid; gap: 18px; margin-top: 44px; }
+  @media (min-width: 900px) { .fit-grid { grid-template-columns: 1fr 1fr; gap: 22px; } }
+  .fit-box { padding: 30px 26px; border: 1px solid var(--latte-line); border-radius: 18px; background: var(--latte-2); }
+  .fit-box h3 { margin-bottom: 16px; color: var(--espresso); }
+  .fit-box ul { list-style: none; margin: 0; padding: 0; }
+  .fit-box li { position: relative; padding: 10px 0 10px 26px; border-top: 1px solid rgba(88, 25, 35, 0.18); }
+  .fit-box li:first-child { border-top: 0; }
+  .fit-box li::before { content: ""; position: absolute; left: 2px; top: 1.15em; width: 9px; height: 9px; border-radius: 50%; }
+  .fit-yes li::before { background: var(--wine); }
+  .fit-no li::before { border: 1.5px solid var(--coffee-muted); }
+
+  /* Završni poziv */
+  .final { background: var(--wine); text-align: center; }
+  .final h2 { max-width: 14em; margin: 0 auto; }
+  .final .lead { margin-left: auto; margin-right: auto; }
+  .final .actions { justify-content: center; }
+  .final .others { margin: 26px 0 0; font-size: 0.98rem; }
+  .final .others a { white-space: nowrap; }
+  .final .note { color: rgba(235, 221, 196, 0.78); }
+
+  /* Podnožje */
+  .site-footer { background: var(--ink); padding: 44px 0; font-size: 0.92rem; color: var(--muted); }
+  .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 22px 40px; }
+  .footer-brand .wordmark { font-size: 1.3rem; }
+  .footer-brand p { margin: 6px 0 0; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
+  .footer-links a { text-decoration: none; }
+  .footer-links a:hover { color: var(--cream); }
+
+  .hero h1 { max-width: 12em; }
+  .items { display: grid; gap: 16px; margin-top: 48px; }
+  @media (min-width: 900px) { .items { grid-template-columns: 1fr 1fr; gap: 20px; } }
+  .item {
+    display: grid; grid-template-columns: auto 1fr; gap: 0 20px;
+    padding: 26px 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--espresso-2);
+  }
+  .item .step-num { grid-row: span 3; font-size: 2.3rem; }
+  .item h3 { margin: 2px 0 12px; }
+  .item .fixes { margin: 0 0 10px; color: var(--muted); font-size: 0.98rem; }
+  .item .fixes b { color: var(--rose); font-weight: 600; font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; margin-right: 6px; }
+  .item .gets { margin: 0; }
+
+  .inside-shots .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
+  @media (min-width: 900px) { .inside-shots .shot img { max-height: none; } }
+
+  .guarantee {
+    display: grid; gap: 18px; margin-top: 44px; padding: 32px 26px;
+    border-radius: 18px; background: var(--wine-card); color: var(--cream);
+  }
+  @media (min-width: 900px) { .guarantee { grid-template-columns: 1fr 1.4fr; padding: 44px; gap: 48px; } }
+  .guarantee p { margin: 0 0 12px; }
+  .guarantee p:last-child { margin-bottom: 0; }
+  .guarantee .muted { color: var(--muted); }
+
+  .faq { margin-top: 40px; border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    list-style: none; cursor: pointer; padding: 20px 36px 20px 0; position: relative;
+    font-family: var(--serif); font-size: clamp(1.15rem, 2.4vw, 1.35rem); line-height: 1.3; color: var(--cream-2);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-family: var(--sans); font-size: 1.5rem; color: var(--rose); }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin: 0 0 22px; max-width: 40em; }
+
+  .sticky-buy {
+    position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 10px 10px 10px 18px; border-radius: 999px;
+    background: rgba(18, 15, 14, 0.94); border: 1px solid var(--line);
+    transform: translateY(140%); transition: transform .25s ease;
+  }
+  .sticky-buy.show { transform: none; }
+  .sticky-buy span { font-size: 0.9rem; line-height: 1.35; color: var(--cream); }
+  .sticky-buy .btn { white-space: nowrap; flex-shrink: 0; }
+  @media (min-width: 900px) { .sticky-buy { display: none; } }
+
+  /* KREM TEMA (Željko 9. 12.: publika gen X, bez tamne i smeđe pozadine). Ovaj blok mora ostati zadnji. */
+  :root {
+    --espresso: #F6EFE2; --espresso-2: #FFFBF5; --ink: #EFE3CF;
+    --cream: #141414; --cream-2: #581923; --muted: #5E5E5E;
+    --line: rgba(0, 0, 0, 0.12); --rose: #A3304A; --wine-card: #F7E4E1; --on-wine: #F6EFE2;
+    --latte-2: #FFFBF5;
+  }
+  .skip { background: var(--on-wine); }
+  .btn-primary { color: var(--on-wine); }
+  .btn-outline { border-color: rgba(0, 0, 0, 0.35); }
+  .btn-outline:hover { border-color: var(--wine); color: var(--wine); }
+  .btn-cream { background: var(--on-wine); border-color: var(--on-wine); color: var(--wine); }
+  .text-link { border-bottom-color: rgba(0, 0, 0, 0.35); }
+  .proof h2, .fit h2, .fit-box h3 { color: var(--wine); }
+  .final, .final h2, .final h3, .final p, .final a { color: var(--on-wine); }
+  .final .btn-cream, .final a.btn-cream { color: var(--wine); }
+  .final .consent { color: rgba(246, 239, 226, 0.88); }
+  .final .note { color: rgba(246, 239, 226, 0.8); }
+  .sticky-buy { background: rgba(246, 239, 226, 0.97) !important; }
+
+  /* Poslije posla / The After Work Pack, 25. 12. 2026. */
+  .hero h1 { max-width: none; font-size: clamp(1.95rem, 8.1vw, 4.6rem); line-height: 1.1; }
+  .hero .lead strong { font-weight: 600; }
+  .hero .me { max-width: 36em; margin: 18px 0 0; }
+  .story { padding: 56px 0; }
+  @media (min-width: 900px) { .story { padding: 80px 0; } }
+  .story .wrap { max-width: 780px; }
+  .story h2 { font-size: clamp(1.7rem, 4.6vw, 2.5rem); margin-bottom: 18px; }
+  .story p { font-size: clamp(1.08rem, 2.2vw, 1.22rem); margin: 0; }
+  .story.alt { background: var(--ink); }
+  .story .note { font-size: 0.92rem; margin-top: 16px; }
+  .item .step-num { grid-row: span 2; }
+  .fit-box p { margin: 0; }
+
+  /* AI Content Engine, 1. 1. 2027. */
+  .hero h1 { font-size: clamp(1.75rem, 7.2vw, 3.8rem); max-width: 17em; }
+  .hero .txt { max-width: 38em; margin-top: 22px; }
+  .hero .txt p:last-child { margin-bottom: 0; }
+  .story .wrap { max-width: 760px; }
+  .story h2 { font-size: clamp(1.45rem, 5.2vw, 2.2rem); line-height: 1.18; margin-bottom: 22px; }
+  .story h3 { margin: 30px 0 14px; }
+  .story p { font-size: clamp(1.06rem, 2.2vw, 1.18rem); margin: 0 0 1em; }
+  .story blockquote { margin: 0 0 1.1em; padding: 16px 18px; border-left: 3px solid var(--wine); background: var(--espresso-2); border-radius: 0 12px 12px 0; font-family: var(--serif); font-size: 1.18rem; line-height: 1.5; }
+  .pop { list-style: none; margin: 0 0 1.2em; padding: 0; }
+  .pop li { position: relative; padding: 10px 0 10px 26px; border-top: 1px solid var(--line); }
+  .pop li:first-child { border-top: 0; }
+  .pop li::before { content: ""; position: absolute; left: 2px; top: 1.2em; width: 9px; height: 9px; border-radius: 50%; background: var(--wine); }
+  .item p:last-child { margin-bottom: 0; }
+  .price { text-align: center; } .price h2 { font-size: clamp(2.4rem, 9vw, 3.6rem); }
+  .price .actions { justify-content: center; }
+  .final .txt { max-width: 38em; margin: 24px auto 0; } .final h3 { margin: 26px 0 0; }
+  .actions + p { margin-top: 20px !important; }
+  .usk { margin: 44px auto 0; padding: 28px 22px; max-width: 34em; border: 1px solid rgba(246,239,226,.4); border-radius: 18px; scroll-margin: 20px; }
+  .usk h3 { margin: 0 0 10px; } .usk .actions { margin-top: 18px; }
 </style>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "y6tkpssbam");
+</script>
+<script defer="" src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-<div class="bar"><a href="/f/content">Paket od 8 €: 8 sustava i 2 skrivena bonusa →</a></div>
-<main>
-<h1>AI Content Engine</h1>
-<p class="lead">Sustav za sadržaj koji se gleda: psihologija pažnje i Claude postupak koji ti pomaže planirati, pisati i provjeriti objave prije nego što ih objaviš.</p>
-<div class="card">
-<h2>Što je unutra</h2>
-<ul><li>Sedam lekcija: psihologija pažnje, veza s publikom, viralna mehanika, građenje prve rečenice, arhitektura sadržaja, AI Content Engine i poboljšavanje sadržaja.</li><li>Claude projekt s uputama i datotekama znanja, postavljen kao tvoj pomoćnik za sadržaj.</li><li>Ocjena scenarija prije objave, generator kutova i banka prvih rečenica.</li><li>Kontrolne liste i vodič za karusele.</li></ul>
-<p>Za tebe ako gradiš posao na internetu uz posao od 8 do 16, želiš objavljivati redovito i želiš znati zašto neka objava radi, a ne samo kopirati tuđe.</p>
+<a class="skip" href="#main">Preskoči na sadržaj</a>
+<header class="site-header">
+<div class="wrap">
+<a class="wordmark" href="/">MojBiznis.online</a>
+<nav aria-label="Glavni sadržaj" class="header-links">
+<a class="plain" href="#inside">Što je unutra</a>
+<a class="btn btn-primary btn-small" href="#uskoro">39 €</a>
+</nav>
 </div>
-<div class="rule">
-<p><strong>Hrvatska verzija stiže uskoro.</strong> Zaprati @mojbiznisonline i saznat ćeš prvi kad bude spremna.</p>
-<a class="btn" href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">Zaprati @mojbiznisonline →</a>
+</header>
+<main id="main">
+<section aria-labelledby="hero-title" class="hero"><div class="wrap">
+<p class="eyebrow">AI Content Engine</p>
+<h1 id="hero-title">PRESTANI GUBITI VRIJEME NA PITANJE: ŠTO DANAS OBJAVITI?</h1>
+<p class="lead"><strong>Sistem za stvaranje Instagram sadržaja koji privlači pažnju i kupce</strong></p>
+<div class="txt"><p>Znaš da moraš biti na društvenim mrežama. Znaš da trebaš redovito objavljivati. Ali svaki put kad sjedneš stvarati sadržaj, počinje ista priča.</p>
+<p>Što objaviti? Kako započeti? Kako privući pažnju? Kako napisati nešto što neće izgledati kao još jedna generička objava koju je napisao ChatGPT?</p>
+<p>A onda prolaze sati. Ideje se gomilaju, objave se odgađaju, a tvoj sadržaj i dalje ne pokazuje ono što tvoje poslovanje zaista nudi.</p>
+<p>Vrijeme je da prestaneš improvizirati. Vrijeme je za sistem.</p>
+<p>AI Content Engine daje ti strategiju, praktične metode, jasne modele i AI alate pomoću kojih ćeš ideje pretvarati u strukturiran, smislen i zanimljiv sadržaj.</p>
 </div>
-<p>Dok čekaš, kreni od onoga što je spremno danas: <a href="/f/content">paket od 8 €, osam kratkih sustava da te na Instagramu vide →</a></p>
-<p class="muted"><em>Rezultati se razlikuju od osobe do osobe i nisu zajamčeni. Izgradnja posla na internetu traži vrijeme, učenje i dosljedan trud.</em></p>
-<footer>mojbiznis.online</footer>
+<div class="actions"><a class="btn btn-primary" href="#uskoro">ŽELIM SVOJ AI CONTENT ENGINE · 39 €</a></div>
+<p class="note">Jednokratno plaćanje. Pristup edukacijskim materijalima i alatima.<br>30 dana, puni povrat novca.</p>
+</div></section>
+<section class="story alt"><div class="wrap"><h2>ISTI MAJSTOR, ISTI POSAO, DVIJE OBJAVE</h2><p>Zamisli majstora koji popravlja karburatore. Zna svoj posao. Na Instagram napiše ovo:</p>
+<blockquote>Popravljam karburatore. Povoljno. Javite se u inbox.</blockquote>
+<p>Preskočiš je prije riječi „povoljno”. Objava govori o njemu, a ne o čovjeku koji jutros ne može upaliti auto.</p>
+<p>Sad isti majstor, isti posao, druga objava:</p>
+<blockquote>Karburator ne crkne odjednom. Prvo se auto guši na hladno. Onda na semaforu sam diže gas. Na kraju troši kao da cijeli dan voziš u drugoj brzini. Guši ti se auto na hladno? Pošalji mi godište i motor. Reći ću ti je li to karburator ili nešto skuplje.</blockquote>
+<p>Prvu objavu preskočiš. Drugu pošalješ prijatelju koji svako jutro psuje auto.</p>
+<p>Majstor nije postao pametniji. Samo je počeo od čovjeka kojem piše. To je razlika između objave i sistema.</p>
+</div></section>
+<section class="story"><div class="wrap"><h2>TVOJ PROBLEM NIJE NEDOSTATAK IDEJA. TVOJ PROBLEM JE ŠTO NEMAŠ SISTEM.</h2><p>Vjerojatno ti je ovo poznato.</p>
+<p>Čuvaš zanimljive reelove. Spremaš objave koje su ti privukle pažnju. Zapisuješ ideje za kasnije. Gledaš tutorijale o Instagramu i umjetnoj inteligenciji. Čak znaš koristiti ChatGPT ili Claude.</p>
+<p>Ali kad trebaš stvoriti vlastiti sadržaj, opet krećeš od početka.</p>
+<p><strong>Ne znaš što objaviti.</strong> Imaš puno ideja, ali ne znaš koje su vrijedne tvoje pažnje.</p>
+<p><strong>Ne uspijevaš privući pažnju.</strong> Ljudi prolaze pokraj tvojih objava prije nego što uopće dođu do tvoje poruke.</p>
+<p><strong>Tvoj sadržaj zvuči generički.</strong> Objave su korektne, ali ne ostavljaju dojam i ne razlikuju te od drugih.</p>
+<p><strong>Previše vremena trošiš na pisanje.</strong> Pišeš, brišeš, prepravljaš i ponovno počinješ.</p>
+<p>A tvoje poslovanje ne može čekati da dobiješ inspiraciju.</p>
+<h3>Rješenje nije još jedan AI alat. Rješenje je način na koji ga koristiš.</h3>
+<p>Umjesto nasumičnog objavljivanja, dobivaš strukturiran proces koji te vodi kroz svaki korak: od razumijevanja publike, preko pronalaženja ideja i pisanja prvih rečenica, do stvaranja, procjene i poboljšavanja sadržaja.</p>
+<p>Ne moraš svaki put izmišljati novi postupak. Imaš sistem kojem se vraćaš.</p>
+</div></section>
+<section class="story alt"><div class="wrap"><h2>UPOZNAJ AI CONTENT ENGINE</h2><h3>Tvoj kompletan sistem za pametnije stvaranje sadržaja.</h3>
+<p>AI Content Engine objedinjuje psihologiju ljudske pažnje, strategiju sadržaja, praktične metode pisanja i umjetnu inteligenciju u jedan primjenjiv sistem.</p>
+</div></section>
+<section id="inside"><div class="wrap"><h2>ŠTO DOBIVAŠ?</h2><div class="items"><article class="item"><div class="step-num">01</div><div><h3>Psihologija privlačenja pažnje</h3><p>Zašto se na nekim objavama ljudi zaustavljaju, a druge samo preskaču?</p>
+<p>Nauči koristiti znatiželju, relevantnost, emocionalne okidače i informacijske praznine kako bi tvoj sadržaj imao veću šansu privući pažnju.</p>
+</div></article><article class="item"><div class="step-num">02</div><div><h3>Sistem povezivanja s publikom</h3><p>Prestani stvarati sadržaj za publiku koju zapravo ne poznaješ.</p>
+<p>Nauči prepoznati što tvoju publiku muči, što želi postići, čega se boji, što je frustrira i što je motivira na djelovanje.</p>
+<p>Te uvide pretvori u sadržaj u kojem će se ljudi prepoznati.</p>
+</div></article><article class="item"><div class="step-num">03</div><div><h3>Mehanizmi viralnosti</h3><p>Viralni sadržaj nije samo sreća.</p>
+<p>Iza sadržaja koji se masovno gleda, komentira i dijeli često se nalaze prepoznatljivi obrasci i elementi.</p>
+<p>Ne moraš kopirati tuđe viralne objave. Nauči razumjeti što ih čini zanimljivima i primijeniti ta načela na vlastiti sadržaj.</p>
+</div></article><article class="item"><div class="step-num">04</div><div><h3>Umjetnost prve rečenice</h3><p>Imaš samo nekoliko trenutaka da nekome daš razlog da zastane.</p>
+<p>Nauči stvarati snažne početke koji privlače pažnju, bude znatiželju i jasno pokazuju publici zašto bi trebala nastaviti gledati ili čitati.</p>
+</div></article><article class="item"><div class="step-num">05</div><div><h3>Arhitektura sadržaja</h3><p>Dosta je objava koje nemaju međusobnu vezu i nemaju jasno određenu svrhu.</p>
+<p>Umjesto da svaki dan razmišljaš o jednoj izoliranoj objavi, počet ćeš graditi povezani sadržaj koji tvojoj publici postupno predstavlja tvoje znanje, vrijednost i ponudu.</p>
+</div></article><article class="item"><div class="step-num">06</div><div><h3>AI Content Engine: tvoj AI strateški asistent</h3><p>Ovdje sve dolazi zajedno.</p>
+<p>Nauči pretvoriti Claude u strukturiranog asistenta koji razumije kontekst tvojeg poslovanja i pomaže ti u istraživanju, razvoju ideja, stvaranju sadržaja i njegovu poboljšavanju.</p>
+<p>Umjesto da svaki put objašnjavaš tko si, što radiš i kome se obraćaš, postavljaš sistem koji raspolaže tim kontekstom.</p>
+</div></article><article class="item"><div class="step-num">07</div><div><h3>Sistem optimizacije sadržaja</h3><p>Objaviti sadržaj nije isto što i napraviti dobar posao.</p>
+<p>Nauči procjenjivati svoje objave, prepoznati njihove slabosti, poboljšati scenarije i donositi kvalitetnije odluke na temelju rezultata i reakcija publike.</p>
+</div></article></div></div></section>
+<section class="story alt"><div class="wrap"><h2>OVO NIJE JOŠ JEDNA ZBIRKA AI PROMPTOVA.</h2><p>Budimo iskreni.</p>
+<p>Koliko puta ti je ChatGPT već napisao objavu?</p>
+<p>Dobiješ tekst. Možda ga malo doradiš. Možda ga čak i objaviš.</p>
+<p>Ali je li to zaista sadržaj koji odgovara tvojoj publici, tvojem poslovanju i tvojoj strategiji?</p>
+<p>AI može napisati tekst. Ali kvalitetan sadržaj zahtijeva mnogo više od samog teksta.</p>
+<p>Zato AI Content Engine nije još jedan paket promptova koji ćeš preuzeti, pregledati i zaboraviti.</p>
+<p>Dobivaš povezani sistem koji uključuje:</p>
+<ul class="pop"><li><strong>7 strukturiranih edukacijskih lekcija:</strong> nauči načela i strategiju stvaranja sadržaja koji ima svrhu.</li>
+<li><strong>Namjenski Claude Project:</strong> postavi svoj AI sistem za stratešku pomoć u stvaranju sadržaja.</li>
+<li><strong>4 datoteke znanja:</strong> daj umjetnoj inteligenciji kontekst potreban za relevantnije i kvalitetnije rezultate.</li>
+<li><strong>Script Score:</strong> procijeni kvalitetu scenarija prije objavljivanja i prepoznaj što treba poboljšati.</li>
+<li><strong>210 prvih rečenica:</strong> pronađi inspiraciju i prevladaj problem praznog ekrana.</li>
+<li><strong>Generator kutova:</strong> pretvori jednu ideju u više različitih pristupa i kutova gledanja.</li>
+<li><strong>6 praktičnih ček-lista:</strong> uvedi strukturu i dosljednost u svoj proces stvaranja sadržaja.</li>
+<li><strong>Vodič za karusele:</strong> nauči oblikovati zanimljive i strukturirane karusele.</li>
+</ul><p>Sve je osmišljeno tako da radi zajedno.</p>
+<p>Ne dobivaš samo alate. Dobivaš način rada koji možeš ponovno koristiti.</p>
+<div class="actions"><a class="btn btn-primary" href="#uskoro">ŽELIM SVOJ AI CONTENT ENGINE · 39 €</a></div>
+</div></section>
+<section class="story"><div class="wrap"><h2>ZAMISLI DA VIŠE NE MORAŠ SVAKI PUT POČINJATI OD NULE.</h2><p>Trebaš novu objavu? Umjesto višesatnog razmišljanja, prolaziš kroz jasan proces.</p>
+<p><strong>1. Kreneš od publike.</strong> Što tvoje potencijalne kupce muči? Što žele? Koji problem pokušavaju riješiti?</p>
+<p><strong>2. Razvijaš ideju.</strong> Jednu temu sagledavaš iz različitih kutova. Pronalaziš pristup koji će tvojoj publici biti zanimljiv i relevantan.</p>
+<p><strong>3. Oblikuješ prvu rečenicu.</strong> Stvaraš početak koji privlači pažnju i daje ljudima razlog da nastave.</p>
+<p><strong>4. Pišeš sadržaj.</strong> Razvijaš poruku, strukturu i scenarij koji imaju jasan cilj.</p>
+<p><strong>5. Procjenjuješ i poboljšavaš.</strong> Provjeravaš kvalitetu, prepoznaješ slabosti i dorađuješ sadržaj prije objavljivanja.</p>
+<p><strong>6. Učiš iz reakcija publike.</strong> Promatraš što funkcionira, što ne funkcionira i kako iskustvo možeš iskoristiti za sljedeću objavu.</p>
+<p>Umjetna inteligencija ne razmišlja umjesto tebe. Pomaže ti kvalitetnije i učinkovitije provesti vlastitu strategiju.</p>
+</div></section>
+<section class="story alt"><div class="wrap"><h2>ZA KOGA JE AI CONTENT ENGINE?</h2><p>Posebno je koristan ako:</p>
+<ul class="pop"><li>Gradiš osobni brend i želiš da te ljudi prepoznaju po znanju i vrijednosti koju pružaš.</li>
+<li>Pokrećeš internetsko poslovanje i želiš privući potencijalne kupce.</li>
+<li>Prodaješ digitalne proizvode, usluge, edukacije ili vlastito znanje.</li>
+<li>Već koristiš ChatGPT ili Claude, ali želiš od njih dobiti mnogo više.</li>
+<li>Želiš manje vremena trošiti na razmišljanje o objavama, a više na razvoj svojeg poslovanja.</li>
+</ul><p>Ne moraš biti profesionalni copywriter. Ne moraš imati marketinšku agenciju. Ne moraš imati hiljade pratitelja. Ne moraš biti stručnjak za umjetnu inteligenciju.</p>
+<p>Trebaš imati nešto vrijedno za ponuditi, publiku kojoj se želiš obratiti i spremnost da naučiš koristiti sistem.</p>
+</div></section>
+<section class="story"><div class="wrap"><h2>ŠTO SE DOGAĐA NAKON KUPOVINE?</h2><p>Dobit ćeš pristup znanju i alatima: sedam lekcija, gotovi promptovi i datoteke za Claude, sve na jednom mjestu. Odmah nakon plaćanja.</p>
+<p>Započinješ s lekcijama i upoznaješ temeljna načela stvaranja sadržaja. Zatim postavljaš svoj Claude Project, dodaješ datoteke znanja i učiš koristiti dostupne alate.</p>
+<p>Nakon toga primjenjuješ naučeno na vlastitom profilu i u svojem poslovanju.</p>
+</div></section>
+<section class="story alt"><div class="wrap"><h2>KOLIKO TE KOŠTA NASTAVITI PO STAROM?</h2><p>Još jedna večer provedena u potrazi za idejom.</p>
+<p>Još jedan sat prepravljanja objave.</p>
+<p>Još jedan generički tekst koji ne zvuči kao ti.</p>
+<p>Još jedna sedmica u kojoj objavljuješ manje nego što planiraš.</p>
+<p>Vrijeme koje ulažeš u stvaranje sadržaja također ima svoju cijenu.</p>
+<p>Možeš nastaviti improvizirati i svaki put iznova prolaziti isti proces.</p>
+<p>Ili možeš uložiti u sistem koji će ti pomoći da taj proces strukturiraš.</p>
+</div></section>
+<section class="story price"><div class="wrap"><h2>SAMO 39 €</h2><p>Jednokratno plaćanje.</p>
+<p>30 dana, puni povrat novca.</p>
+<div class="actions"><a class="btn btn-primary" href="#uskoro">DA, ŽELIM SVOJ AI CONTENT ENGINE</a></div>
+<p>Prestani nagađati. Počni stvarati s jasnim planom.</p>
+</div></section>
+<section><div class="wrap"><h2>ČESTO POSTAVLJANA PITANJA</h2><div class="faq"><details><summary>Trebam li prethodno iskustvo s umjetnom inteligencijom?</summary><p>Ne. Sistem je osmišljen tako da te kroz lekcije i praktične upute vodi korak po korak. Nije potrebno napredno tehničko znanje.</p>
+</details><details><summary>Moram li imati Claude?</summary><p>Za korištenje AI radnog procesa i namjenskog Claude Projecta potreban ti je pristup Claudeu te mogućnost kreiranja i korištenja Projectsa.</p>
+<p>Dovoljan je i besplatan račun.</p>
+</details><details><summary>Je li AI Content Engine namijenjen isključivo Instagramu?</summary><p>Ne. Modeli su posebno korisni za kratke videoformate, reelove i karusele, ali temeljna načela možeš primijeniti i na drugim društvenim mrežama i kanalima komunikacije.</p>
+</details><details><summary>Hoće li AI Content Engine automatski stvarati i objavljivati sadržaj umjesto mene?</summary><p>AI Content Engine pruža ti strukturu, metode, upute i AI radni proces koji ti pomažu u stvaranju sadržaja. Ti i dalje donosiš odluke o strategiji, idejama, porukama i konačnom objavljivanju.</p>
+</details><details><summary>Već koristim ChatGPT. Zašto mi treba AI Content Engine?</summary><p>Zato što pristup AI alatu nije isto što i znanje o tome kako ga koristiti za stvaranje kvalitetnog sadržaja.</p>
+<p>Ako ChatGPT-u samo napišeš „daj mi 10 ideja za Instagram”, dobit ćeš odgovor.</p>
+<p>Ali znaš li koje ideje odgovaraju tvojoj publici? Koja ima najveći potencijal? Kako je pretvoriti u sadržaj koji privlači pažnju? Kako procijeniti je li rezultat dovoljno dobar?</p>
+<p>AI Content Engine daje ti upravo tu dodatnu strukturu: strategiju, kontekst, upute i proces procjene.</p>
+</details><details><summary>Je li riječ o pretplati?</summary><p>Ne. Cijena je 39 € uz jednokratno plaćanje.</p>
+</details></div></div></section>
+<section class="final"><div class="wrap"><h2>DOSTA JE NAGAĐANJA. VRIJEME JE ZA SISTEM.</h2><div class="txt"><p>Svaka nova objava ne bi trebala počinjati pitanjem: „Što danas objaviti?”</p>
+<p>Zamisli da umjesto nasumičnih pokušaja imaš sistem kojem se vraćaš svaki put kad trebaš stvoriti nešto novo.</p>
+<p>To je ono što ti donosi AI Content Engine.</p>
+<h3>AI CONTENT ENGINE · 39 €</h3>
+<div class="actions"><a class="btn btn-cream" href="#uskoro">ŽELIM PRISTUP AI CONTENT ENGINEU</a></div>
+<p>Jedan sistem. Jasniji proces. Pametniji način stvaranja sadržaja.</p>
+</div><div id="uskoro" class="usk"><h3>Prodaja se otvara uskoro.</h3><p>Zaprati @mojbiznisonline i saznat ćeš prvi.</p><div class="actions"><a class="btn btn-cream" href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">Zaprati @mojbiznisonline</a></div></div></div></section>
 </main>
+<footer class="site-footer">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="wordmark" href="/">MojBiznis.online</a>
+<p>Digitalni proizvodi za ljude koji rade od osam do četiri.<br>MojBiznis.online je brend obrta Kvik iz Hrvatske.</p>
+</div>
+<nav aria-label="Podnožje" class="footer-links">
+<a href="mailto:kontakt@mojbiznis.online">kontakt@mojbiznis.online</a>
+<a href="/privatnost">Politika privatnosti</a>
+<a href="/uvjeti">Uvjeti korištenja</a>
+<span>© 2027 MojBiznis.online</span>
+</nav>
+</div>
+</footer>
 </body>
 </html>
