@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Besplatni tečaj: tvoja Instagram stranica bez lica u 7 večeri | mojbiznis.online</title>
-<meta name="description" content="7 Claude promptova iz reela, poboljšanih, jedan po večeri, uz to što napraviti sa svakim odgovorom, i kako sadržaj postaje izvor prihoda."/>
+<title>Besplatni vodič: tvoja Instagram stranica bez lica u 7 večeri | mojbiznis.online</title>
+<meta name="description" content="Kompletne upute, jedna po večeri: kako objavljivati na Instagramu bez pokazivanja lica, uz ChatGPT ili Claude."/>
 <meta name="robots" content="noindex"/>
 <meta name="theme-color" content="#F6EFE2"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23581923'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23EBDDC4'%3EM%3C/text%3E%3C/svg%3E"/>
@@ -60,117 +60,123 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
 .tools{margin:40px 0 8px}
 .rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px 10px;margin:12px 0;background:#fff}
 .rung .price{font-family:var(--serif);font-size:1.45rem;color:var(--wine);margin:0 0 2px}
+.zaprati{border:2px solid #5a1a24;border-radius:12px;padding:20px 18px;margin:26px 0;text-align:center;background:#fffdf7;color:#2a1a1a}.zaprati h2{margin:0 0 6px;font-size:1.35rem;color:#5a1a24}.zaprati p{margin:0 0 14px}@media print{.zaprati{display:none}}
 </style>
 </head>
 <body>
-<div class="bar"><a href="#alati">Tri alata za sljedeći korak: paket, Engine i The Small Exit →</a></div>
+<div class="bar"><a href="#alati">Što kad ovo prođeš? Sljedeći korak →</a></div>
 <main>
 <h1>Tvoja Instagram stranica bez lica u 7 večeri</h1>
 <div class="rule">
-<p>Napisao si CLAUDE. Evo besplatnog tečaja koji sam obećao. To je sedam promptova iz reela, poboljšanih, jedan po večeri. Uz svaki piše točno što napraviti s odgovorom, pa nakon tjedan dana imaš nišu, popis problema o kojima ćeš objavljivati, prve scenarije i plan za 30 dana.</p>
-<p>Na kraju te čeka dio koji je reel samo spomenuo: kako sadržaj postaje izvor prihoda.</p>
-<p><span class="k">Kako:</span> otvori Claude (ili ChatGPT), pokreni prompt te večeri u istom razgovoru i označi večer kad je gotova. Napredak ostaje spremljen u ovom pregledniku.</p>
+<p>Napisao si CLAUDE. Evo kompletnih uputa koje sam obećao, jedna po večeri. Nakon tjedan dana imat ćeš temu, popis onoga što ljude muči, prvi video i plan za 30 dana.</p>
+<p><span class="k">Što ti treba:</span> mobitel i ChatGPT ili Claude. To su programi kojima pišeš kao prijatelju, a oni ti odgovore. Za početak su dovoljne besplatne verzije.</p>
+<p><span class="k">Kako:</span> svaku večer pritisni „Kopiraj”, zalijepi poruku u ChatGPT ili Claude i pošalji. Uvijek piši u istom razgovoru, da program pamti što si već rekao. Ispod svake poruke piše što napraviti s odgovorom.</p>
 </div>
 <div class="progress"><div class="bar2"><i id="pbar"></i></div><p id="ptext">0 / 7 večeri gotovo</p></div>
 <div class="card form">
-<h2>Tvoji podaci, jednom</h2>
-<p>Upiši ih nakon prve večeri. Svaki gumb „Kopiraj” onda ih sam stavi u prompt. Ništa što upišeš ne izlazi iz tvog preglednika.</p>
-<label for="f-niche">Tvoja niša<span class="hint">Dobiješ je prve večeri.</span></label>
+<h2>Ispuni jednom, pa samo kopiraj</h2>
+<p>Ovo upiši nakon prve večeri. Gumb „Kopiraj” zatim sam stavi tvoje odgovore u poruku. Naša stranica ne vidi što upišeš. Vidi to samo ChatGPT ili Claude, kad im pošalješ poruku.</p>
+<label for="f-niche">O čemu pišeš<span class="hint">To ćeš znati nakon prve večeri. Na primjer: vrt na balkonu.</span></label>
 <input id="f-niche" type="text"/>
-<label for="f-person">Jedna osoba za koju objavljuješ<span class="hint">Na primjer, „ljudi stariji od 50 koji rade od 8 do 16 i ne žele se snimati”.</span></label>
+<label for="f-person">Tko te čita<span class="hint">Zamisli jednu osobu. Na primjer: žena od 45 godina koja živi u stanu i voli cvijeće.</span></label>
 <input id="f-person" type="text"/>
-<label for="f-topic">Tema tvog prvog reela<span class="hint">Izaberi jedan problem s druge večeri.</span></label>
+<label for="f-topic">Što tu osobu muči<span class="hint">Izaberi jednu stvar s popisa od druge večeri.</span></label>
 <input id="f-topic" type="text"/>
-<label for="f-hours">Koliko sati tjedno možeš dati, uz posao<span class="hint">Budi iskren. 5 je dobar početak.</span></label>
+<label for="f-hours">Koliko sati tjedno imaš<span class="hint">Budi iskren. I tri sata su dobar početak.</span></label>
 <input id="f-hours" type="text"/>
 <button class="btn small" type="button" id="f-clear">Obriši polja</button>
 </div>
 <div class="card" id="c1">
-<h2><span class="num">1</span>Večer 1: Pronađi nišu koja može zarađivati</h2>
-<div class="prompt" id="p1">Predloži 10 Instagram niša u kojima profil bez lica može privući ljude koji će platiti da riješe svoj problem. Ne zanimaju me prazne brojke. Za svaku nišu napiši: tko je ta jedna osoba, koji bi problem platila da riješi i kako bi početnik bez kamere tamo zaradio prvi novac (vlastiti mali proizvod, usluga ili preporuka proizvoda koje stvarno koristi). Poredaj ih od najlakše za početnika. Zatim mi postavi tri pitanja o mom iskustvu i preporuči jednu nišu koja mi najbolje pristaje.</div>
+<h2><span class="num">1</span>Večer 1: Nađi o čemu ćeš pisati</h2>
+<div class="prompt" id="p1">Želim imati Instagram stranicu na kojoj se ne vidi moje lice. Predloži mi 10 tema. Za svaku napiši koga bi zanimala i što te ljude muči. Poredaj ih od najlakše za početnika. Zatim me pitaj tri stvari o mom životu i poslu i preporuči mi jednu.</div>
 <button class="btn small copy" type="button" data-p="p1">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> izaberi jednu nišu i upiši je gore. Ne biraj najveću. Biraj onu o kojoj nešto znaš i kojom bi se rado bavio godinu dana.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Izaberi jednu temu i upiši je gore. Ne onu najpopularniju, nego onu o kojoj nešto znaš i o kojoj možeš pričati godinu dana.</p>
 <label class="done"><input type="checkbox" id="d1"/> Gotovo</label>
 </div>
+<div class="zaprati">
+<h2>Ovo ti je koristilo?</h2>
+<p>Svaki dan objavim nešto slično, za ljude koji rade od 8 do 16.</p>
+<a class="btn" href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">Zaprati @mojbiznisonline</a>
+</div>
+
 <div class="card" id="c2">
-<h2><span class="num">2</span>Večer 2: Otkrij što tvojim ljudima treba</h2>
-<div class="prompt" id="p2">Moja niša je [NIŠA], a objavljujem za [OSOBA]. Navedi 20 konkretnih problema, frustracija i izazova koje ta osoba ima upravo sada. Uz svaki napiši rečenicu kojom bi ga ona sama opisala, njezinim riječima. Označi 5 problema za koje bi najvjerojatnije platila rješenje.</div>
+<h2><span class="num">2</span>Večer 2: Saznaj što te ljude muči</h2>
+<div class="prompt" id="p2">Pišem o ovome: [TEMA]. Čita me: [OSOBA]. Napiši mi 20 stvari koje tu osobu muče baš sada. Svaku napiši onako kako bi je ona sama rekla prijateljici za kavom. Označi pet koje je najviše tište.</div>
 <button class="btn small copy" type="button" data-p="p2">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> spremi popis. To je tvoj plan sadržaja za idući mjesec, a označenih 5 problema kandidati su za tvoj prvi proizvod.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Spremi taj popis. Svaka stavka je jedna tvoja objava, pa već imaš o čemu pisati tjednima.</p>
 <label class="done"><input type="checkbox" id="d2"/> Gotovo</label>
 </div>
 <div class="card" id="c3">
-<h2><span class="num">3</span>Večer 3: Pretvori jedan problem u reel</h2>
-<div class="prompt" id="p3">Napiši scenarij za Instagram reel od 20 do 30 sekundi o temi [TEMA] za profil bez lica u niši [NIŠA], za [OSOBA]. Daj mi: prvu rečenicu na ekranu (najviše 10 riječi), kadrove koje mogu snimiti mobitelom bez lica (ruke, stol, šetnja, ekran), tekst na ekranu za svaki kadar i jedan jasan poziv na kraju. Zatim napiši opis do 150 riječi.</div>
+<h2><span class="num">3</span>Večer 3: Napravi prvi video, bez lica</h2>
+<div class="prompt" id="p3">Napiši mi kratak video od 15 sekundi o ovome: [PROBLEM]. Gleda ga: [OSOBA]. Moje lice se ne smije vidjeti. Napiši što da snimim mobitelom (ruke, stol, šetnju ili ekran), koji tekst da stavim preko slike i na kraju tekst objave, kratak i običan, kao da pričam prijatelju.</div>
 <button class="btn small copy" type="button" data-p="p3">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> snimi ga sutra, za manje od 30 minuta. Kratko i objavljeno bolje je od dugog i isplaniranog.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Snimi ga sutra. Možeš snimiti i sebe, pa lice prekriti podlogom s tekstom. Ne mora biti savršeno, mora biti objavljeno.</p>
 <label class="done"><input type="checkbox" id="d3"/> Gotovo</label>
 </div>
 <div class="card" id="c4">
-<h2><span class="num">4</span>Večer 4: Napiši prve rečenice koje zaustave skrolanje</h2>
-<div class="prompt" id="p4">Napiši 10 prvih rečenica za reelove bez lica u niši [NIŠA], za [OSOBA]. Svaka najviše 10 riječi i svaka mora natjerati tu osobu da pomisli „to sam ja”. Uz svaku u jednoj rečenici napiši zašto bi stala. Zatim izaberi 3 najjače i objasni zašto.</div>
+<h2><span class="num">4</span>Večer 4: Napiši prvu rečenicu zbog koje netko stane</h2>
+<div class="prompt" id="p4">Napiši mi 10 prvih rečenica za video o ovome: [PROBLEM]. Čita ih: [OSOBA]. Neka budu kratke, do 10 riječi, i neka ta osoba pomisli: to sam ja. Izaberi tri najbolje i reci mi zašto.</div>
 <button class="btn small copy" type="button" data-p="p4">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> prva rečenica ide na ekran u prvoj sekundi, ne na kraj. Ostalih devet čuvaj za sljedeće reelove.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Najbolju stavi preko slike odmah na početku videa. Ostale čuvaj za sljedeće objave.</p>
 <label class="done"><input type="checkbox" id="d4"/> Gotovo</label>
 </div>
 <div class="card" id="c5">
-<h2><span class="num">5</span>Večer 5: Pronađi besplatne snimke koje smiješ koristiti</h2>
-<div class="prompt" id="p5">Preporuči 5 besplatnih stranica s b-roll snimkama, stock videima i animacijama koje se legalno smiju koristiti u komercijalne svrhe. Za svaku napiši gdje na stranici piše licenca i što sa snimkama smijem, a što ne. Ako za neku stranicu nisi siguran, reci to.</div>
+<h2><span class="num">5</span>Večer 5: Nađi besplatne snimke</h2>
+<div class="prompt" id="p5">Preporuči mi 5 stranica s besplatnim snimkama i slikama koje smijem staviti u svoje objave, i kad nešto prodajem. Za svaku napiši gdje na stranici to piše i što ne smijem. Ako nisi siguran, reci mi.</div>
 <button class="btn small copy" type="button" data-p="p5">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> prije prve objave sam otvori stranicu s licencom. Najsigurnija snimka ipak je tvoja: ruke, stol, šalica, ulica, snimljeni mobitelom.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Prije nego što nešto preuzmeš, provjeri na samoj stranici. Najbolje su ipak tvoje snimke: ruke, šalica, stol, ulica.</p>
 <label class="done"><input type="checkbox" id="d5"/> Gotovo</label>
 </div>
 <div class="card" id="c6">
-<h2><span class="num">6</span>Večer 6: Izaberi kako će stranica zarađivati</h2>
-<div class="prompt" id="p6">Daj mi 4 načina na koja profil bez lica u niši [NIŠA] može zarađivati: vlastiti mali digitalni proizvod, usluga u gotovom paketu, preporuka proizvoda koje stvarno koristim (affiliate) i suradnje s brendovima. Za svaki: koliko pratitelja realno treba, koliko vremena do prvog novca i što početnik može napraviti ovaj tjedan. Bez obećanja zarade i bez brojki koje ne možeš potkrijepiti. Preporuči jedan za potpunog početnika.</div>
+<h2><span class="num">6</span>Večer 6: Razmisli kako bi stranica mogla zarađivati</h2>
+<div class="prompt" id="p6">Moja stranica je o ovome: [TEMA]. Na njoj se ne vidi moje lice. Napiši mi 4 načina na koja bi jednom mogla zarađivati. Objasni ih kao nekome tko to nikad nije radio. Za svaki napiši što mogu napraviti već ovaj tjedan. Ne obećavaj mi zaradu i ne izmišljaj brojke. Na kraju preporuči jedan za početak.</div>
 <button class="btn small copy" type="button" data-p="p6">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> za većinu početnika najjači prvi korak je mali vlastiti proizvod, napravljen iz jednog od pet problema koje si označio druge večeri.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Za početak je najčešće najlakše nešto malo svoje: popis, kratke upute ili savjet koji ljudima rješava jednu od onih pet briga.</p>
 <label class="done"><input type="checkbox" id="d6"/> Gotovo</label>
 </div>
 <div class="card" id="c7">
-<h2><span class="num">7</span>Večer 7: Isplaniraj sljedećih 30 dana</h2>
-<div class="prompt" id="p7">Napravi kalendar sadržaja za 30 dana za Instagram profil bez lica u niši [NIŠA], za [OSOBA]. Kombiniraj reelove, karusele i storyje. Dani 1 do 14: rast publike. Dani 15 do 30: jedna ponuda, kroz riječ u komentaru, besplatan poklon pa mali proizvod. Za svaku objavu: prva rečenica, oblik i jedna stvar koju tražim od gledatelja. Imam [X] sati tjedno uz posao, pa neka bude realno.</div>
+<h2><span class="num">7</span>Večer 7: Složi objave za mjesec dana</h2>
+<div class="prompt" id="p7">Složi mi objave za 30 dana. Tema: [TEMA]. Čita me: [OSOBA]. Moje lice se ne vidi. Imam [SATI] sati tjedno. Za svaki dan napiši prvu rečenicu, što da snimim i jednu stvar koju ću zamoliti ljude: da spreme, pošalju ili komentiraju.</div>
 <button class="btn small copy" type="button" data-p="p7">Kopiraj</button>
-<p class="then"><span class="k">Što s odgovorom:</span> stavi plan u kalendar na mobitelu i objavi prvu objavu sutra, ne kad bude savršena.</p>
+<p class="then"><span class="k">Što s odgovorom:</span> Prepiši plan u kalendar na mobitelu i sutra objavi prvu objavu. Ako neki dan preskočiš, samo nastavi sljedeći.</p>
 <label class="done"><input type="checkbox" id="d7"/> Gotovo</label>
 </div>
-<h2>Kako sadržaj postaje izvor prihoda</h2>
-<p>To je dio koji je reel obećao. U jednom retku:</p>
-<p class="chain"><b>Objava</b> zaustavi pravu osobu → <b>ona komentira riječ</b> → <b>automatska poruka</b> joj pošalje besplatan poklon → <b>poklon</b> pokaže da znaš o čemu govoriš → <b>mali proizvod</b> riješi jedan njezin problem → i sve to radi dok si ti na poslu.</p>
-<p>Prvi dio tog stroja, riječ u komentaru i poruku koja sama stigne dok si na poslu, postaviš <a href="/f/content">uz Paket „Poslije posla” za 8 €</a>, zajedno s brojem koji pokazuje vide li tvoje objave i ljudi koji te ne prate.</p>
+<div class="card">
+<h2>Nakon prvog tjedna: saznaj što ljudima valja</h2>
+<p>Ispod svake objave Instagram ti pokazuje koliko ju je ljudi vidjelo i spremilo. Ne trebaš više od toga.</p>
+<div class="prompt" id="p8">Ovo su moje objave i brojevi uz njih: [PREPIŠI: o čemu je objava, koliko pregleda, koliko spremanja, koliko komentara]. Koje dvije da ponovim na drugi način? Što da prestanem raditi? Ako je objava premalo za zaključak, reci mi.</div>
+<button class="btn small copy" type="button" data-p="p8">Kopiraj</button>
+<p class="then"><span class="k">Što s odgovorom:</span> ponovi najbolju objavu s novom snimkom i novom prvom rečenicom. Gledaj spremanja, a ne lajkove: tko spremi, tome je trebalo.</p>
+</div>
+<h2>Kako se od toga može zarađivati</h2>
+<p>Ukratko, ide ovako:</p>
+<p class="chain"><b>Netko vidi tvoju objavu</b> i prepozna se → <b>napiše jednu riječ u komentar</b> → <b>poruka mu sama stigne</b>, s nečim korisnim i besplatnim → <b>vidi da znaš o čemu govoriš</b> → <b>kupi nešto malo</b> što mu rješava jednu brigu.</p>
+<p>Ti si na isti način došao ovamo. Kako se ta poruka postavi i kako da tvoje objave vide i ljudi koji te ne poznaju, piše <a href="/f/content">u Paketu „Poslije posla” za 8 €</a>.</p>
 <div class="card">
 <h2>AI pomaže, a misliš ti</h2>
 <p>AI nam danas može pomoći i u poslovima za koje se nismo školovali i u kojima nemamo iskustva. I nije teško početi.</p>
 <p>Ali to nije dozvola da isključimo mozak. Dapače, sada ga koristimo brže i jače. Barem se meni tako čini.</p>
 </div>
 <section class="tools" id="alati">
-<h2>Tri alata, jedan redoslijed</h2>
-<p>Ne trebaš sva tri večeras. Trebaš sljedeći.</p>
+<h2>Sljedeći korak</h2>
 <div class="rung">
-<span class="tag">Kreni odavde</span>
+<span class="tag">Kad kreneš objavljivati</span>
 <h3>Paket „Poslije posla” · 8 €</h3>
-<p>Postupak zbog kojeg tvoju stranicu vide: broj dosega, datoteka glasa, rutina za prvu rečenicu, mjesec objava u jednom sjedenju i automatska poruka. S licem ili bez njega.</p>
+<p>Objaviš, a vide te samo prijatelji? Paket ti pokaže kako doći do ljudi koji te ne poznaju, kako objave za cijeli mjesec složiti u jednom sjedenju i kako namjestiti da poruka sama odgovori na komentar. S licem ili bez njega.</p>
+<p>Trideset dana, puni povrat novca, bez pitanja.</p>
 <a class="btn" href="/f/content">Pogledaj paket →</a>
 </div>
-<div class="rung">
-<span class="tag">Kad želiš da svaka objava radi namjerno</span>
-<h3>AI Content Engine</h3>
-<p>Od sedam promptova do sustava: psihologija reelova, građenje prve rečenice, ocjena scenarija i Claude projekt postavljen kao tvoj pomoćnik za sadržaj.</p>
-<a class="btn" href="/f/claude">Pogledaj Engine →</a>
-</div>
-<div class="rung">
-<span class="tag">Kad si spreman prodavati</span>
-<h3>The Small Exit</h3>
-<p>Pretvori stranicu u prihod: mali vlastiti proizvod i funnel koji ga prodaje dok si na poslu.</p>
-<a class="btn" href="/f/ai">Pogledaj The Small Exit →</a>
-</div>
-<p>Svaki ima jamstvo povrata novca od 30 dana. Rizik je na meni, trud je na tebi.</p>
 </section>
+<div class="zaprati">
+<h2>Ovo ti je koristilo?</h2>
+<p>Svaki dan objavim nešto slično, za ljude koji rade od 8 do 16.</p>
+<a class="btn" href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">Zaprati @mojbiznisonline</a>
+</div>
 <p class="muted"><em>Rezultati nisu zajamčeni i razlikuju se od osobe do osobe. Izgradnja online posla traži vrijeme, dosljedan trud i spremnost na učenje. Ovaj sadržaj je samo edukativan i ne obećava određene financijske rezultate.</em></p>
 <footer>Ovo je besplatno. Za sljedeću lekciju zaprati <a href="https://www.instagram.com/mojbiznisonline/" rel="noopener" target="_blank">@mojbiznisonline</a>.</footer>
 </main>
 <script>
-var CFG={"prefix": "mb_cl_", "zamjene": {"[NIŠA]": "f-niche", "[OSOBA]": "f-person", "[TEMA]": "f-topic", "[X]": "f-hours"}, "copied": "Kopirano", "prog": "večeri gotovo", "all": "Svih sedam je gotovo. Sad objavi prvu objavu sutra, ne kad bude savršena."};
+var CFG={"prefix": "mb_cl_", "zamjene": {"[TEMA]": "f-niche", "[OSOBA]": "f-person", "[PROBLEM]": "f-topic", "[SATI]": "f-hours"}, "copied": "Kopirano", "prog": "večeri gotovo", "all": "Svih sedam je gotovo. Sutra objavi prvu objavu, ne kad bude savršena."};
 (function(){
   var st=null; try{st=window.localStorage}catch(e){}
   function g(id){return document.getElementById(id)}
